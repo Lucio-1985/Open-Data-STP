@@ -1,0 +1,45 @@
+lista,valor
+tipo_fonte,Nacional
+tipo_fonte,Internacional
+tema,População e demografia
+tema,Economia e contas nacionais
+tema,Preços
+tema,Finanças públicas
+tema,Moeda e banca
+tema,Comércio externo
+tema,Emprego
+tema,Educação
+tema,Saúde
+tema,Energia
+tema,Agricultura e pescas
+tema,Turismo
+tema,Ambiente e clima
+tema,Território e geografia
+tema,Governação
+frequencia,Mensal
+frequencia,Trimestral
+frequencia,Semestral
+frequencia,Anual
+frequencia,Plurianual
+frequencia,Pontual
+frequencia,Irregular
+nivel_geografico,Nacional
+nivel_geografico,Ilha
+nivel_geografico,Distrital
+nivel_geografico,Local
+formato,PDF
+formato,Excel
+formato,CSV
+formato,API
+formato,Página web
+formato,Outro
+acesso,Fácil (API)
+acesso,Médio (Excel/CSV)
+acesso,Difícil (PDF)
+prioridade,Alta
+prioridade,Média
+prioridade,Baixa
+estado_projeto,Inventariado
+estado_projeto,Recolhido
+estado_projeto,Limpo
+estado_projeto,No pacote
