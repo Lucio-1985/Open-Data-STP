@@ -2,8 +2,8 @@
 
 Projeto para **reunir, organizar e facilitar o acesso aos dados públicos de São Tomé e Príncipe** — estatísticas, finanças públicas, energia e outros — num único ponto de acesso, com dados limpos e prontos a usar.
 
-> Estado: **Fase 1 — inventário** (96 fontes inventariadas em [`inventario/`](inventario/)).
-> Primeiros dados limpos: **receitas fiscais 2017–2025** em [`dados/limpos/impostos/`](dados/limpos/impostos/).
+> Estado: **Fase 1 — inventário** (124 fontes inventariadas em [`inventario/`](inventario/)).
+> Dados limpos: **receitas fiscais 2017–2025** em [`dados/limpos/impostos/`](dados/limpos/impostos/) e **comércio externo mensal 2023–2025** em [`dados/limpos/aga/`](dados/limpos/aga/).
 
 ## About this project (English)
 
@@ -60,7 +60,7 @@ Cada ficheiro Excel tem uma folha **"Leia-me"** com a fonte dos dados, a data da
 | 0 | Preparação do projeto | ✅ Concluída |
 | 1 | Inventário das bases de dados de STP | 🟡 Em curso |
 | 2 | Pacote Python — fontes internacionais (APIs) | ⚪ Por iniciar |
-| 3 | Fontes nacionais (INE, BCSTP, Finanças) | 🟡 Em curso: receitas fiscais 2017–2025 já disponíveis |
+| 3 | Fontes nacionais (INE, BCSTP, Finanças) | 🟡 Em curso: receitas fiscais 2017–2025 e comércio externo 2023–2025 já disponíveis |
 | 4 | Painel público | ⚪ Por iniciar |
 | 5 | Parcerias e continuidade | ⚪ Por iniciar |
 
