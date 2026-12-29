@@ -1,0 +1,192 @@
+ano,ordem_no_quadro,codigo,designacao,nivel,oge_dobras,orcamentado_soma_meses_dobras,executado_soma_meses_dobras,pct_execucao_publicada
+2021,0,1111,Imposto Sobre Rendimento das Pessoas Singulares,grupo,358124618.0,358124618.02,364548814.89,101.79
+2021,1,11110101,Imposto sobre Rendimentos do Trabalho por Conta de Outrem,detalhe,307308362.0,307308361.99,307580870.22,100.09
+2021,2,11110102,Imposto sobre Rendimentos do Trabalho por Conta Própria,detalhe,36027745.0,36027744.99,45332314.52,125.83
+2021,3,11110103,Impostos sobre Rendimentos de Capitais Individuais,detalhe,14788511.0,14788510.99,11635630.15,78.68
+2021,4,111102,Imposto Sobre Rendimento das Pessoas Colectivas,subgrupo,69248049.0,69248049.01,72578995.43,104.81
+2021,5,11110202,Imposto Industrial,detalhe,65754562.0,65754561.98,62315726.64,94.77
+2021,6,11110203,Imposto sobre Rendimentos de Capital de Pessoas Jurídicas,detalhe,3493487.0,3493487.01,10263268.79,293.78
+2021,7,1112,Imposto sobre o Património,grupo,13322865.0,13322865.0,14998671.2,112.58
+2021,8,11120100,Imposto Predial Urbano,detalhe,2004773.0,2004773.01,2524336.84,125.92
+2021,9,11120200,Imposto sobre Sucess ões e Doações,detalhe,1890005.0,1890005.01,3028894.0,160.26
+2021,10,11120300,Imposto sobre Transações Imobiliárias a Título Oneroso,detalhe,5378321.0,5378320.99,4613261.64,85.78
+2021,11,11120400,Imposto sobre Veículos Automóveis,detalhe,4049766.0,4049766.0,4832178.72,119.32
+2021,12,1114,Imposto Sobre Consumo,grupo,243079263.0,243079263.0,241786995.36,99.47
+2021,13,11140400,Imposto sobre o Consumo de Bebidas Alcoólicas,detalhe,92761690.0,92761689.98,95106148.0,102.53
+2021,14,11140500,Imposto sobre o Consumo de Servi ços de Telecomunicações,detalhe,47442879.0,47442878.99,38784356.85,81.75
+2021,15,11140600,Imposto sobre o Consumo de Servi ços Hoteleiros e Similares,detalhe,7735504.0,7735503.99,8682307.78,112.24
+2021,16,11140700,Imposto sobre o Consumo de Servi ços de Água e Energia,detalhe,12169495.0,12169495.0,10060317.0,82.67
+2021,17,11140800,Imposto sobre o Consumo de Servi ços Bancários e de Seguros,detalhe,11138603.0,11138603.0,11313153.33,101.57
+2021,18,11140900,Imposto sobre o Consumo de Servi ços Diversos,detalhe,25929949.0,25929948.98,39677373.38,153.02
+2021,19,11141000,Imposto sobre o Consumo de Produção Local,detalhe,45901143.0,45901143.03,38163339.02,83.14
+2021,20,1119,Imposto de selo,grupo,62264427.0,62264426.98,66706910.29,107.13
+2021,21,11190101,Selo de Verba,detalhe,37584628.0,37584628.0,39053656.64,103.91
+2021,22,11190102,Selo de Conhecimento e Cobran ça,detalhe,4436974.0,4436974.0,4118040.45,92.81
+2021,23,11190103,Selo de Cheque,detalhe,12328.0,12327.99,19863.67,161.13
+2021,24,11190104,Selo de Assistência,detalhe,20230497.0,20230496.99,23515349.53,116.24
+2021,25,191,Impostos e taxas diversas,grupo,8217494.0,8217493.99,3222996.06,39.22
+2021,26,11190400,Impostos de Foros,detalhe,374694.0,374694.0,1164104.5,310.68
+2021,27,19110000,Juros de Mora,detalhe,1708939.0,1708938.99,565464.74,33.09
+2021,28,19120000,Juros Compensatórios,detalhe,3506147.0,3506147.0,310120.73,8.85
+2021,29,19130000,Multas Fiscais,detalhe,1612904.0,1612904.0,303797.66,18.84
+2021,30,19140000,Multas sobre Dívidas,detalhe,1014810.0,1014810.01,879508.43,86.67
+2021,31,TOTAL,Receita total,total,754256716.0,754256715.98,763843383.23,101.27
+2022,0,1111,Imposto Sobre Rendimento das Pessoas Singulares,grupo,375339312.0,375339312.0,421016857.0,112.17
+2022,1,11110101,Imposto sobre Rendimentos do Trabalho por Conta de Outrem,detalhe,317354024.0,317354025.0,360340891.0,113.55
+2022,2,11110102,Imposto sobre Rendimentos do Trabalho por Conta Própria,detalhe,44334572.0,44334574.0,49695102.0,112.09
+2022,3,11110103,Impostos sobre Rendimentos de Capitais Individuais,detalhe,13650716.0,13650715.0,10980864.0,80.44
+2022,4,111102,Imposto Sobre Rendimento das Pessoas Colectivas,subgrupo,64898545.0,64898546.0,89988099.0,138.66
+2022,5,11110202,Imposto Industrial,detalhe,54927631.0,54927632.0,80790879.0,147.09
+2022,6,11110203,Imposto sobre Rendimentos de Capital de Pessoas Jurídicas,detalhe,9970914.0,9970914.0,9197223.0,92.24
+2022,7,1112,Imposto sobre o Património,grupo,15280729.0,15280726.0,16532803.0,108.19
+2022,8,11120100,Imposto Predial Urbano,detalhe,2885447.0,2885447.0,2588381.0,89.7
+2022,9,11120200,Imposto sobre Sucessões e Doações,detalhe,3660736.0,3660736.0,2612747.0,71.37
+2022,10,11120300,Imposto sobre Transações Imobiliárias a Título Oneroso,detalhe,2841306.0,2841307.0,6736960.0,237.11
+2022,11,11120400,Imposto sobre Veículos Automóveis,detalhe,5893240.0,5893238.0,4594714.0,77.97
+2022,12,1114,Imposto Sobre Consumo,grupo,240441460.0,240441459.0,256607159.0,106.72
+2022,13,11140400,Imposto sobre o Consumo de Bebidas Alcoólicas,detalhe,92850455.0,92850453.0,95181268.0,102.51
+2022,14,11140500,Imposto sobre o Consumo de Serviços de Telecomunicações,detalhe,36355559.0,36355560.0,36280448.0,99.79
+2022,15,11140600,Imposto sobre o Consumo de Serviços Hoteleiros e Similares,detalhe,7958787.0,7958786.0,21400081.0,268.89
+2022,16,11140700,Imposto sobre o Consumo de Serviços de Água e Energia,detalhe,10446758.0,10446758.0,10965966.0,104.97
+2022,17,11140800,Imposto sobre o Consumo de Serviços Bancários e de Seguros,detalhe,11521125.0,11521127.0,12271266.0,106.51
+2022,18,11140900,Imposto sobre o Consumo de Serviços Diversos,detalhe,39154639.0,39154637.0,39241331.0,100.22
+2022,19,11141000,Imposto sobre o Consumo de Produção Local,detalhe,42154137.0,42154139.0,41266802.0,97.9
+2022,20,1119,Imposto de selo,grupo,70785387.0,70785386.0,78176881.0,110.44
+2022,21,11190101,Selo de Verba,detalhe,40564516.0,40564513.0,46043172.0,113.51
+2022,22,11190102,Selo de Conhecimento e Cobrança,detalhe,5371163.0,5371164.0,4679723.0,87.13
+2022,23,11190103,Selo de Cheque,detalhe,28299.0,28298.0,12016.0,42.46
+2022,24,11190104,Selo de Assistência,detalhe,24821409.0,24821408.0,27441977.0,110.56
+2022,25,191,Impostos e taxas diversas,grupo,3571739.0,3571740.0,4251397.0,119.03
+2022,26,11190400,Impostos de Foros,detalhe,1616912.0,1616912.0,1307703.0,80.88
+2022,27,19110000,Juros de Mora,detalhe,552717.0,552717.0,382697.0,69.24
+2022,28,19120000,Juros Compensatórios,detalhe,277530.0,277529.0,1592914.0,573.96
+2022,29,19130000,Multas Fiscais,detalhe,239155.0,239155.0,436432.0,182.49
+2022,30,19140000,Multas sobre Dívidas,detalhe,885425.0,885426.0,531650.0,60.04
+2022,31,TOTAL,Receita total,total,770317172.0,770317172.0,854216201.0,110.89
+2023,0,1111,Imposto Sobre Rendimento das Pessoas Singulares,grupo,429820441.0,429820440.0,441642100.63,102.75
+2023,1,11110101,Imposto sobre Rendimentos do Trabalho por Conta de Outrem,detalhe,362903249.0,362903247.0,375359505.34,103.43
+2023,2,11110102,Imposto sobre Rendimentos do Trabalho por Conta Própria,detalhe,53061250.0,53061251.0,53293342.71,100.44
+2023,3,11110103,Impostos sobre Rendimentos de Capitais Individuais,detalhe,13855942.0,13855941.0,11108396.53,80.17
+2023,4,11110104,IERS - Imposto Especial sobre Rendimentos de Pessoas,detalhe,,,1880857.05,
+2023,5,111102,Imposto Sobre Rendimento das Pessoas Colectivas,subgrupo,110305938.0,110305939.0,107367846.0,97.34
+2023,6,11110202,Imposto Industrial,detalhe,98511330.0,98511328.0,85280896.93,86.57
+2023,7,11110203,Imposto sobre Rendimentos de Capital de Pessoas Jurídicas,detalhe,11794608.0,11794609.0,22086948.07,187.26
+2023,8,1112,Imposto sobre o Património,grupo,18232360.0,18232360.0,16487766.28,90.43
+2023,9,11120100,Imposto Predial Urbano,detalhe,2705752.0,2705753.0,2779447.89,102.72
+2023,10,11120200,Imposto sobre Sucessões e Doações,detalhe,3135296.0,3135296.0,2174330.0,69.35
+2023,11,11120300,Imposto sobre Transações Imobiliárias a Título Oneroso,detalhe,6553490.0,6553491.0,6407425.0,97.77
+2023,12,11120400,Imposto sobre Veículos Automóveis,detalhe,5837822.0,5837821.0,5126564.39,87.82
+2023,13,1114,Imposto Sobre Consumo,grupo,139998514.0,139998514.0,130352060.45,93.11
+2023,14,11140400,Imposto sobre o Consumo de Bebidas Alcoólicas,detalhe,53360687.0,33007344.0,31496980.0,59.03
+2023,15,11140500,Imposto sobre o Consumo de Serviços de Telecomunicações,detalhe,19084188.0,22966143.0,20484717.5,107.34
+2023,16,11140600,Imposto sobre o Consumo de Serviços Hoteleiros e Similares,detalhe,9597698.0,18438740.0,12456638.49,129.79
+2023,17,11140700,Imposto sobre o Consumo de Serviços de Água e Energia,detalhe,6562297.0,14242906.0,5542825.0,84.46
+2023,18,11140800,Imposto sobre o Consumo de Serviços Bancários e de Seguros,detalhe,7074173.0,14658932.0,8030972.15,113.53
+2023,19,11140900,Imposto sobre o Consumo de Serviços Diversos,detalhe,21535294.0,24718198.0,26476514.38,122.94
+2023,20,11141000,Imposto sobre o Consumo de Produção Local,detalhe,22784177.0,11966249.0,25348803.93,111.26
+2023,21,1116,Imposto sobre Valor Acrescentado (IVA),grupo,183722842.0,183722841.0,295080808.63,160.61
+2023,22,111601,Imposto sobre Valor Acrescentado - Importação,subgrupo,110233705.0,110233705.0,172334126.71,156.34
+2023,23,11160101,Imposto sobre Valor Acrescentado Dedutível,detalhe,93698649.0,75773023.0,127539665.71,136.12
+2023,24,11160102,Imposto sobre Valor Acrescentado não Dedutível,detalhe,16535056.0,34460682.0,44794461.0,270.91
+2023,25,111602,Imposto sobre Valor Acrescentado - Interno,subgrupo,73489137.0,73489137.0,125599853.22,170.91
+2023,26,11160201,Imposto sobre Valor Acrescentado Interno Regime Normal,detalhe,66140223.0,51742104.0,105136645.8,158.96
+2023,27,11160202,Imposto sobre Valor Acrescentado Interno Regime Especial,detalhe,3679615.0,21747033.0,20463206.42,556.12
+2023,28,1117,Imposto Especial de Consumo - IEC,grupo,49932411.0,49932411.0,42345659.0,84.81
+2023,29,111701,Imposto Especial de Consumo - Importação,subgrupo,37460000.0,36519094.0,31464933.0,84.0
+2023,30,111702,Imposto Especial de Consumo - Interno,subgrupo,12472411.0,13413317.0,10880726.0,87.24
+2023,31,1119,Imposto de selo,grupo,42133125.0,42133124.0,60621428.54,143.88
+2023,32,11190101,Selo de Verba,detalhe,23234242.0,23223586.0,38567611.39,165.99
+2023,33,11190102,Selo de Conhecimento e Cobrança,detalhe,2922855.0,3173113.0,5170391.19,176.9
+2023,34,11190103,Selo de Cheque,detalhe,7143.0,182778.0,18844.97,263.82
+2023,35,11190104,Selo de Assistência,detalhe,13837273.0,13422037.0,16864580.99,121.88
+2023,36,11190205,Selo sobre Operações Financeiras*,detalhe,741430.0,666090.0,0.0,0.0
+2023,37,11190206,Selo sobre Operações Societárias*,detalhe,556073.0,547701.0,0.0,0.0
+2023,38,11190207,Selo sobre Transmissões Patrimoniais*,detalhe,463394.0,488506.0,0.0,0.0
+2023,39,11190208,Selo sobre Actos Jurídicos Documentados*,detalhe,370715.0,429312.0,0.0,0.0
+2023,40,191,Impostos e taxas diversas,grupo,5017964.0,3056426.0,14080074.56,280.59
+2023,41,11190400,Impostos de Foros,detalhe,1739974.0,1739974.0,304185.0,17.48
+2023,42,19110000,Juros de Mora,detalhe,409930.0,409928.0,358330.35,87.41
+2023,43,19120000,Juros Compensatórios,detalhe,1776182.0,1776182.0,7079828.15,398.6
+2023,44,19130000,Multas Fiscais,detalhe,482357.0,482358.0,1277067.0,264.76
+2023,45,19140000,Multas sobre Dívidas,detalhe,609521.0,609522.0,1168616.0,191.73
+2023,46,TOTAL,Receita total,total,979163595.0,977423620.0,1108002021.0,113.16
+2024,0,1111,Imposto Sobre Rendimento das Pessoas Singulares,grupo,496426431.0,502666787.0,501833960.76,101.09
+2024,1,11110101,Imposto sobre Rendimentos do Trabalho por Conta de Outrem,detalhe,417435912.0,350825940.0,419225470.89,100.43
+2024,2,11110102,Imposto sobre Rendimentos do Trabalho por Conta Própria,detalhe,60171457.0,107392050.0,58160089.45,96.66
+2024,3,11110103,Impostos sobre Rendimentos de Capitais Individuais,detalhe,15712638.0,42177289.0,18590824.41,118.32
+2024,4,11110104,IERS - Imposto Especial sobre Rendimentos de Pessoas,detalhe,3106424.0,28234453.0,5857575.01,188.56
+2024,5,111102,Imposto Sobre Rendimento das Pessoas Colectivas,subgrupo,119686773.0,130634423.0,137783016.23,115.12
+2024,6,11110202,Imposto Industrial,detalhe,107958322.0,102020845.0,116330964.82,107.76
+2024,7,11110203,Imposto sobre Rendimentos de Capital de Pessoas Jurídicas,detalhe,11728451.0,21841876.0,21452050.41,182.91
+2024,8,1112,Imposto sobre o Património,grupo,20675494.0,24768665.0,14363010.75,69.47
+2024,9,11120100,Imposto Predial Urbano,detalhe,3068322.0,5531358.0,2745791.11,89.49
+2024,10,11120200,Imposto sobre Sucessões e Doações,detalhe,3555425.0,5978421.0,1088011.89,30.6
+2024,11,11120300,Imposto sobre Transações Imobiliárias a Título Oneroso,detalhe,7431657.0,8021012.0,3739406.22,50.32
+2024,12,11120400,Imposto sobre Veículos Automóveis,detalhe,6620090.0,6621596.0,6789802.53,102.56
+2024,13,1114,Imposto Sobre Consumo,grupo,47899704.0,43909694.0,13748426.35,28.7
+2024,14,11140400,Imposto sobre o Consumo de Bebidas Alcoólicas,detalhe,,644727.0,500.0,
+2024,15,11140500,Imposto sobre o Consumo de Serviços de Telecomunicações,detalhe,,0.0,0.0,
+2024,16,11140600,Imposto sobre o Consumo de Serviços Hoteleiros e Similares,detalhe,,0.0,967810.61,
+2024,17,11140700,Imposto sobre o Consumo de Serviços de Água e Energia,detalhe,4123986.0,4390804.0,22122.0,0.54
+2024,18,11140800,Imposto sobre o Consumo de Serviços Bancários e de Seguros,detalhe,,0.0,12235.0,
+2024,19,11140900,Imposto sobre o Consumo de Serviços Diversos,detalhe,23625125.0,22497524.0,11904277.12,50.39
+2024,20,11141000,Imposto sobre o Consumo de Produção Local,detalhe,20150593.0,18438090.0,7618.0,0.04
+2024,21,1116,Imposto sobre Valor Acrescentado (IVA),grupo,614901177.0,563699639.0,504263359.23,82.01
+2024,22,111601,Imposto sobre Valor Acrescentado - Importação,subgrupo,311555350.0,286683864.0,316970336.0,101.74
+2024,23,11160101,Imposto sobre Valor Acrescentado Dedutível,detalhe,130799802.0,185823634.0,314668272.0,240.57
+2024,24,11160102,Imposto sobre Valor Acrescentado não Dedutível,detalhe,180755548.0,100024470.0,2302064.0,1.27
+2024,25,111602,Imposto sobre Valor Acrescentado - Interno,subgrupo,303345827.0,401853589.0,242839454.83,80.05
+2024,26,11160201,Imposto sobre Valor Acrescentado Interno Regime Normal,detalhe,240913566.0,222453605.0,221689366.41,92.02
+2024,27,11160202,Imposto sobre Valor Acrescentado Interno Regime Especial,detalhe,62432261.0,55613404.0,21150089.42,33.88
+2024,28,1117,Imposto Especial de Consumo - IEC,grupo,100747058.0,92351468.0,87319028.0,86.67
+2024,29,111701,Imposto Especial de Consumo - Importação,subgrupo,58053532.0,64646032.0,73069188.0,125.87
+2024,30,111702,Imposto Especial de Consumo - Interno,subgrupo,42693526.0,27705436.0,14249840.0,33.38
+2024,31,1119,Imposto de selo,grupo,32329912.0,29635749.0,65885972.78,203.79
+2024,32,11190101,Selo de Verba,detalhe,22704325.0,20812297.0,57378852.66,252.72
+2024,33,11190102,Selo de Conhecimento e Cobrança,detalhe,1869283.0,1713514.0,3869852.53,207.02
+2024,34,11190103,Selo de Cheque,detalhe,19583.0,17952.0,14035.24,71.67
+2024,35,11190104,Selo de Assistência,detalhe,7736721.0,7091997.0,4623234.35,59.76
+2024,36,11190205,Selo sobre Operações Financeiras*,detalhe,,0.0,0.0,
+2024,37,11190206,Selo sobre Operações Societárias*,detalhe,,0.0,0.0,
+2024,38,11190207,Selo sobre Transmissões Patrimoniais*,detalhe,,0.0,0.0,
+2024,39,11190208,Selo sobre Actos Jurídicos Documentados*,detalhe,,0.0,0.0,
+2024,40,191,Impostos e taxas diversas,grupo,5690367.0,4287499.0,7129068.28,125.28
+2024,41,11190400,Impostos de Foros,detalhe,1973129.0,319116.0,405411.08,20.55
+2024,42,19110000,Juros de Mora,detalhe,464860.0,347903.0,1190629.4,256.13
+2024,43,19120000,Juros Compensatórios,detalhe,2014190.0,1186704.0,1026263.87,50.95
+2024,44,19130000,Multas Fiscais,detalhe,546992.0,1216204.0,2670589.93,488.23
+2024,45,19140000,Multas sobre Dívidas,detalhe,691196.0,1217573.0,1836178.0,265.65
+2024,46,TOTAL,Receita total,total,1438356916.0,1314570338.0,1387872273.0,96.49
+2025,0,,EXECUÇÃO DAS RECEITAS VS PROJECÇÃO,grupo,,2025.0,2025.0,
+2025,1,1111,Imposto Sobre Rendimento das Pessoas Singulares,grupo,644087206.0,644087206.0,517592742.09,80.36
+2025,2,11110101,Imposto sobre Rendimentos do Trabalho por Conta de Outrem,detalhe,549251507.0,549251507.0,454541530.06,82.76
+2025,3,11110102,Imposto sobre Rendimentos do Trabalho por Conta Própria,detalhe,61348544.0,61348544.0,45166103.74,73.62
+2025,4,11110103,Impostos sobre Rendimentos de Capitais Individuais,detalhe,24981633.0,24981632.0,15261430.15,61.09
+2025,5,11110104,IERS - Imposto Especial sobre Rendimentos de Pessoas,detalhe,8505523.0,8505521.0,2623676.14,30.85
+2025,6,111102,Imposto Sobre Rendimento das Pessoas Colectivas,subgrupo,151417638.0,151417638.0,177744539.47,117.39
+2025,7,11110202,Imposto Industrial,detalhe,131374919.0,131374918.0,153829099.75,117.09
+2025,8,11110203,Imposto sobre Rendimentos de Capital de Pessoas Jurídicas,detalhe,20042719.0,20042719.0,23915439.72,119.32
+2025,9,1112,Imposto sobre o Património,grupo,16209175.0,16209177.0,20242945.6,124.89
+2025,10,11120100,Imposto Predial Urbano,detalhe,3078900.0,3078900.0,3209555.5,104.24
+2025,11,11120200,Imposto sobre Sucessões e Doações,detalhe,1301346.0,1301344.0,1550204.0,119.12
+2025,12,11120300,Imposto sobre Transações Imobiliárias a Título Oneroso,detalhe,3627676.0,3627676.0,8168909.1,225.18
+2025,13,11120400,Imposto sobre Veículos Automóveis,detalhe,8201253.0,8201252.0,7314277.0,89.18
+2025,14,1114,Imposto Sobre Consumo,grupo,41261832.0,41261831.0,7016943.84,17.01
+2025,15,1116,Imposto sobre Valor Acrescentado (IVA),grupo,750325545.0,750325545.0,640379523.0,85.35
+2025,16,111601,Imposto sobre Valor Acrescentado - Importação,subgrupo,444225011.0,444225008.0,393337309.0,88.54
+2025,17,111602,Imposto sobre Valor Acrescentado - Interno,subgrupo,306100533.0,306100534.0,246603527.0,80.56
+2025,18,1117,Imposto Especial de Consumo (IEC),grupo,121947131.0,121947128.0,114045913.0,93.52
+2025,19,111701,Imposto Especial de Consumo - Importação,subgrupo,88146038.0,88146036.0,111927875.0,126.98
+2025,20,111702,Imposto Especial de Consumo - Interno,subgrupo,33801093.0,33801092.0,2118038.0,6.27
+2025,21,1119,Imposto de selo,grupo,66585171.0,66585169.0,67112790.0,100.79
+2025,22,11190101,Selo de Verba,detalhe,,,59189677.0,
+2025,23,11190102,Selo de Conhecimento e Cobrança,detalhe,,,6251339.0,
+2025,24,11190103,Selo de Cheque,detalhe,,,123912.0,
+2025,25,11190104,Selo de Assistência,detalhe,,,1547863.0,
+2025,26,191,Impostos e taxas diversas,grupo,7951953.0,7951952.0,7002243.0,88.06
+2025,27,11190400,Impostos de Foros,detalhe,447077.0,447078.0,406123.0,90.84
+2025,28,19110000,Juros de Mora,detalhe,1214630.0,1214631.0,2465370.0,202.97
+2025,29,19120000,Juros Compensatórios,detalhe,1084062.0,1084062.0,1920550.0,177.16
+2025,30,19130000,Multas Fiscais,detalhe,3003979.0,3003981.0,1385311.0,46.12
+2025,31,19140000,Multas sobre Dívidas,detalhe,2202206.0,2202204.0,824893.0,37.46
+2025,32,TOTAL,Receita total,total,1799785650.0,1799785650.0,1551137639.0,86.18

@@ -1,0 +1,59 @@
+ano,mes,codigo,designacao,quadro_receitas_dobras,nivel_execucao_dobras,diferenca_dobras
+2022,5,TOTAL,Receita total,79465279.0,79114020.0,351259.0
+2022,8,11190101,Selo de Verba,4186349.0,4231726.0,-45377.0
+2022,8,11190102,Selo de Conhecimento e Cobrança,69197.0,36383.0,32814.0
+2022,8,11190103,Selo de Cheque,151.0,170.0,-19.0
+2022,8,11190104,Selo de Assistência,2110391.0,2657757.0,-547366.0
+2022,8,11190400,Impostos de Foros,139153.0,256159.0,-117006.0
+2022,8,19110000,Juros de Mora,39575.0,46979.0,-7404.0
+2022,8,19120000,Juros Compensatórios,118225.0,91430.0,26795.0
+2022,8,19130000,Multas Fiscais,75052.0,40680.0,34372.0
+2022,8,19140000,Multas sobre Dívidas,45038.0,23022.0,22016.0
+2022,8,TOTAL,Receita total,67905437.0,56149612.0,11755825.0
+2022,10,11110101,Imposto sobre Rendimentos do Trabalho por Conta de Outrem,18043280.0,17286235.0,757045.0
+2022,10,11110102,Imposto sobre Rendimentos do Trabalho por Conta Própria,4979689.0,4736950.0,242739.0
+2022,10,11110103,Impostos sobre Rendimentos de Capitais Individuais,686125.0,619585.0,66540.0
+2022,10,111102,Imposto Sobre Rendimento das Pessoas Colectivas,2473911.0,1460301.0,1013610.0
+2022,10,11110202,Imposto Industrial,2403247.17,1446957.0,956290.17
+2022,10,11110203,Imposto sobre Rendimentos de Capital de Pessoas Jurídicas,70663.75,13344.0,57319.75
+2022,10,1112,Imposto sobre o Património,407681.0,190490.0,217191.0
+2022,10,11120300,Imposto sobre Transações Imobiliárias a Título Oneroso,302996.0,80421.0,222575.0
+2022,10,11120400,Imposto sobre Veículos Automóveis,40954.0,46338.0,-5384.0
+2022,10,1114,Imposto Sobre Consumo,22174620.0,23465803.0,-1291183.0
+2022,10,11140400,Imposto sobre o Consumo de Bebidas Alcoólicas,6885794.0,7979424.0,-1093630.0
+2022,10,11140800,Imposto sobre o Consumo de Serviços Bancários e de Seguros,952706.0,1545224.0,-592518.0
+2022,10,11140900,Imposto sobre o Consumo de Serviços Diversos,4434126.0,4084500.0,349626.0
+2022,10,11141000,Imposto sobre o Consumo de Produção Local,4242392.0,4197052.0,45340.0
+2022,10,11190101,Selo de Verba,4231726.0,3883841.0,347885.0
+2022,10,11190104,Selo de Assistência,2657757.0,2382838.0,274919.0
+2022,10,11190400,Impostos de Foros,256159.0,254647.0,1512.0
+2022,10,19110000,Juros de Mora,46979.0,46746.0,233.0
+2022,10,19120000,Juros Compensatórios,91430.0,88057.0,3373.0
+2022,10,19130000,Multas Fiscais,40680.0,30680.0,10000.0
+2022,10,19140000,Multas sobre Dívidas,23022.0,21849.0,1173.0
+2022,10,TOTAL,Receita total,56149612.0,54504574.0,1645038.0
+2023,7,111102,Imposto Sobre Rendimento das Pessoas Colectivas,1265462.56,4283789.66,-3018327.1
+2023,7,11110202,Imposto Industrial,1262429.96,1402490.79,-140060.83
+2023,7,11110203,Imposto sobre Rendimentos de Capital de Pessoas Jurídicas,3032.6,2881298.87,-2878266.27
+2023,7,1116,Imposto sobre Valor Acrescentado (IVA),47784985.07,47146767.22,638217.85
+2023,7,111601,Imposto sobre Valor Acrescentado - Importação,24469020.85,23830803.0,638217.85
+2023,7,11160101,Imposto sobre Valor Acrescentado Dedutível,1964356.85,1326139.0,638217.85
+2023,7,11190101,Selo de Verba,2805788.13,2723310.63,82477.5
+2023,7,11190104,Selo de Assistência,1023682.89,941233.89,82449.0
+2023,7,191,Impostos e taxas diversas,286842.24,925261.59,-638419.35
+2023,8,11110102,Imposto sobre Rendimentos do Trabalho por Conta Própria,3931766.17,3930521.17,1245.0
+2023,8,1114,Imposto Sobre Consumo,3010784.08,3009245.08,1539.0
+2023,8,11140400,Imposto sobre o Consumo de Bebidas Alcoólicas,100.0,820182.0,-820082.0
+2023,8,11141000,Imposto sobre o Consumo de Produção Local,1048080.97,226459.97,821621.0
+2023,8,1116,Imposto sobre Valor Acrescentado (IVA),60068949.16,56822389.54,3246559.62
+2023,8,111601,Imposto sobre Valor Acrescentado - Importação,33471650.62,30219208.0,3252442.62
+2023,8,11160101,Imposto sobre Valor Acrescentado Dedutível,16013916.62,12761474.0,3252442.62
+2023,8,111602,Imposto sobre Valor Acrescentado - Interno,26597298.54,26603181.54,-5883.0
+2023,8,11160202,Imposto sobre Valor Acrescentado Interno Regime Especial,3295605.27,3301488.27,-5883.0
+2023,8,11190101,Selo de Verba,3704504.63,3690333.45,14171.18
+2023,8,11190104,Selo de Assistência,340648.37,326477.19,14171.18
+2023,8,191,Impostos e taxas diversas,279559.94,3532535.65,-3252975.71
+2023,8,19110000,Juros de Mora,22080.14,21570.14,510.0
+2023,8,19120000,Juros Compensatórios,7587.8,7444.8,143.0
+2023,10,1116,Imposto sobre Valor Acrescentado (IVA),47805471.88,44952301.58,2853170.3
+2024,10,1116,Imposto sobre Valor Acrescentado (IVA),55546431.6,0.0,55546431.6
