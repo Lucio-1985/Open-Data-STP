@@ -2,7 +2,7 @@
 
 Projeto para **reunir, organizar e facilitar o acesso aos dados públicos de São Tomé e Príncipe** — estatísticas, finanças públicas, energia e outros — num único ponto de acesso, com dados limpos e prontos a usar.
 
-> Estado: **Fase 0 — preparação**. O projeto está a começar.
+> Estado: **Fase 1 — inventário** (96 fontes inventariadas em [`inventario/`](inventario/)).
 
 ## About this project (English)
 
@@ -56,8 +56,8 @@ Cada ficheiro Excel tem uma folha **"Leia-me"** com a fonte dos dados, a data da
 
 | Fase | Descrição | Estado |
 |---|---|---|
-| 0 | Preparação do projeto | 🟡 Em curso |
-| 1 | Inventário das bases de dados de STP | ⚪ Por iniciar |
+| 0 | Preparação do projeto | ✅ Concluída |
+| 1 | Inventário das bases de dados de STP | 🟡 Em curso |
 | 2 | Pacote Python — fontes internacionais (APIs) | ⚪ Por iniciar |
 | 3 | Fontes nacionais (INE, BCSTP, Finanças) | ⚪ Por iniciar |
 | 4 | Painel público | ⚪ Por iniciar |
