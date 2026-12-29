@@ -2,7 +2,7 @@
 
 Projeto para **reunir, organizar e facilitar o acesso aos dados públicos de São Tomé e Príncipe** — estatísticas, finanças públicas, energia e outros — num único ponto de acesso, com dados limpos e prontos a usar.
 
-> Estado: **Fase 1 — inventário** (124 fontes inventariadas em [`inventario/`](inventario/)).
+> Estado: **Fase 1 — inventário** (134 fontes inventariadas em [`inventario/`](inventario/)).
 > Dados limpos: **receitas fiscais 2017–2025** em [`dados/limpos/impostos/`](dados/limpos/impostos/) e **comércio externo mensal 2023–2025** em [`dados/limpos/aga/`](dados/limpos/aga/).
 
 ## About this project (English)
