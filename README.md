@@ -2,7 +2,7 @@
 
 Projeto para **reunir, organizar e facilitar o acesso aos dados públicos de São Tomé e Príncipe** — estatísticas, finanças públicas, energia e outros — num único ponto de acesso, com dados limpos e prontos a usar.
 
-> Estado: **Fase 1 — inventário** (134 fontes inventariadas em [`inventario/`](inventario/)).
+> Estado: **Fase 1 concluída** (144 fontes inventariadas em [`inventario/`](inventario/)). Próxima: **Fase 2 — APIs internacionais**.
 > Dados limpos: **receitas fiscais 2017–2025** em [`dados/limpos/impostos/`](dados/limpos/impostos/) e **comércio externo mensal 2023–2025** em [`dados/limpos/aga/`](dados/limpos/aga/).
 
 ## About this project (English)
@@ -58,7 +58,7 @@ Cada ficheiro Excel tem uma folha **"Leia-me"** com a fonte dos dados, a data da
 | Fase | Descrição | Estado |
 |---|---|---|
 | 0 | Preparação do projeto | ✅ Concluída |
-| 1 | Inventário das bases de dados de STP | 🟡 Em curso |
+| 1 | Inventário das bases de dados de STP | ✅ Concluída (144 fontes; os pontos «a confirmar» são resolvidos ao recolher cada fonte) |
 | 2 | Pacote Python — fontes internacionais (APIs) | ⚪ Por iniciar |
 | 3 | Fontes nacionais (INE, BCSTP, Finanças) | 🟡 Em curso: receitas fiscais 2017–2025 e comércio externo 2023–2025 já disponíveis |
 | 4 | Painel público | ⚪ Por iniciar |
@@ -66,10 +66,20 @@ Cada ficheiro Excel tem uma folha **"Leia-me"** com a fonte dos dados, a data da
 
 ## Princípios
 
-- Usar apenas dados **já públicos**;
+- Usar dados **já públicos**, ou dados **cedidos oficialmente** pelas instituições, com autorização por escrito;
 - **Citar sempre a fonte** original;
 - **Nunca** publicar dados individuais de pessoas ou empresas (segredo estatístico);
 - Trabalhar **em complemento** ao Sistema Estatístico Nacional, nunca em substituição.
+
+## Proteção de dados pessoais
+
+O projeto segue a Lei n.º 03/2016 (proteção de dados pessoais) de São Tomé e Príncipe e as orientações da Agência Nacional de Proteção de Dados Pessoais (ANPDP).
+
+1. **Só se publicam números agregados**: totais e médias por ano, mês, distrito, sexo, idade, atividade ou tipo. Nunca registos de pessoas: nomes, números de identificação, moradas, processos individuais.
+2. **Células pequenas**: quando um total corresponde a muito poucas pessoas (menos de 5), e alguém as poderia identificar (por exemplo, num distrito pequeno), o valor é juntado a outra categoria ou substituído por `<5`.
+3. **Dados sensíveis** (saúde, justiça, reclusos, migração, registo civil): mesmo agregados, só se publicam se a instituição de origem os publicar ou autorizar.
+4. **Dados recebidos com registos individuais** nunca são guardados no repositório: são agregados fora dele e só o resultado entra em `dados/`.
+5. Quem encontrar no repositório um dado que identifique uma pessoa deve avisar o autor, para ser retirado de imediato.
 
 ## Licença
 

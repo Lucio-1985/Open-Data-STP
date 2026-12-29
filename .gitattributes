@@ -1,0 +1,5 @@
+# Fins de linha: guardar sempre como LF no repositório (evita os avisos LF/CRLF no Windows)
+* text=auto eol=lf
+*.pdf binary
+*.png binary
+*.xlsx binary
