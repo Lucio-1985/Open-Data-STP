@@ -1,0 +1,1088 @@
+indicador_codigo,indicador_nome,tema,unidade,desagregacao,ano,valor,limite_inferior,limite_superior,fonte_original,data_extracao
+GHED_CHEGDP_SHA2011,Despesa corrente em saúde,Saúde,% do PIB,,2000,9.2884413,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_CHEGDP_SHA2011,Despesa corrente em saúde,Saúde,% do PIB,,2001,9.60864092,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_CHEGDP_SHA2011,Despesa corrente em saúde,Saúde,% do PIB,,2002,9.46526245,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_CHEGDP_SHA2011,Despesa corrente em saúde,Saúde,% do PIB,,2003,11.43068278,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_CHEGDP_SHA2011,Despesa corrente em saúde,Saúde,% do PIB,,2004,10.68648426,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_CHEGDP_SHA2011,Despesa corrente em saúde,Saúde,% do PIB,,2005,10.3185748,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_CHEGDP_SHA2011,Despesa corrente em saúde,Saúde,% do PIB,,2006,7.0654481,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_CHEGDP_SHA2011,Despesa corrente em saúde,Saúde,% do PIB,,2007,6.96705239,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_CHEGDP_SHA2011,Despesa corrente em saúde,Saúde,% do PIB,,2008,5.9257811,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_CHEGDP_SHA2011,Despesa corrente em saúde,Saúde,% do PIB,,2009,5.7073092,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_CHEGDP_SHA2011,Despesa corrente em saúde,Saúde,% do PIB,,2010,5.80294924,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_CHEGDP_SHA2011,Despesa corrente em saúde,Saúde,% do PIB,,2011,5.6508355,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_CHEGDP_SHA2011,Despesa corrente em saúde,Saúde,% do PIB,,2012,7.07299648,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_CHEGDP_SHA2011,Despesa corrente em saúde,Saúde,% do PIB,,2013,8.94060873,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_CHEGDP_SHA2011,Despesa corrente em saúde,Saúde,% do PIB,,2014,7.91452143,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_CHEGDP_SHA2011,Despesa corrente em saúde,Saúde,% do PIB,,2015,6.53226872,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_CHEGDP_SHA2011,Despesa corrente em saúde,Saúde,% do PIB,,2016,7.60211609,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_CHEGDP_SHA2011,Despesa corrente em saúde,Saúde,% do PIB,,2017,7.46631406,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_CHEGDP_SHA2011,Despesa corrente em saúde,Saúde,% do PIB,,2018,5.91960305,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_CHEGDP_SHA2011,Despesa corrente em saúde,Saúde,% do PIB,,2019,5.48078801,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_CHEGDP_SHA2011,Despesa corrente em saúde,Saúde,% do PIB,,2020,7.32044419,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_CHEGDP_SHA2011,Despesa corrente em saúde,Saúde,% do PIB,,2021,7.85889743,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_CHEGDP_SHA2011,Despesa corrente em saúde,Saúde,% do PIB,,2022,5.82492746,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_CHEGDP_SHA2011,Despesa corrente em saúde,Saúde,% do PIB,,2023,5.46488722,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_CHEGDP_SHA2011,Despesa corrente em saúde,Saúde,% do PIB,,2024,4.30211831,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_OOPSCHE_SHA2011,Pagamentos diretos das famílias,Saúde,% da despesa corrente em saúde,,2000,43.98494422,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_OOPSCHE_SHA2011,Pagamentos diretos das famílias,Saúde,% da despesa corrente em saúde,,2001,43.76331912,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_OOPSCHE_SHA2011,Pagamentos diretos das famílias,Saúde,% da despesa corrente em saúde,,2002,42.05860159,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_OOPSCHE_SHA2011,Pagamentos diretos das famílias,Saúde,% da despesa corrente em saúde,,2003,32.01921203,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_OOPSCHE_SHA2011,Pagamentos diretos das famílias,Saúde,% da despesa corrente em saúde,,2004,35.39359551,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_OOPSCHE_SHA2011,Pagamentos diretos das famílias,Saúde,% da despesa corrente em saúde,,2005,33.50328226,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_OOPSCHE_SHA2011,Pagamentos diretos das famílias,Saúde,% da despesa corrente em saúde,,2006,40.13099267,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_OOPSCHE_SHA2011,Pagamentos diretos das famílias,Saúde,% da despesa corrente em saúde,,2007,35.53031976,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_OOPSCHE_SHA2011,Pagamentos diretos das famílias,Saúde,% da despesa corrente em saúde,,2008,30.45824323,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_OOPSCHE_SHA2011,Pagamentos diretos das famílias,Saúde,% da despesa corrente em saúde,,2009,27.61491506,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_OOPSCHE_SHA2011,Pagamentos diretos das famílias,Saúde,% da despesa corrente em saúde,,2010,25.71949449,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_OOPSCHE_SHA2011,Pagamentos diretos das famílias,Saúde,% da despesa corrente em saúde,,2011,23.79647679,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_OOPSCHE_SHA2011,Pagamentos diretos das famílias,Saúde,% da despesa corrente em saúde,,2012,17.79582055,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_OOPSCHE_SHA2011,Pagamentos diretos das famílias,Saúde,% da despesa corrente em saúde,,2013,14.24345229,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_OOPSCHE_SHA2011,Pagamentos diretos das famílias,Saúde,% da despesa corrente em saúde,,2014,15.04175125,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_OOPSCHE_SHA2011,Pagamentos diretos das famílias,Saúde,% da despesa corrente em saúde,,2015,16.01808656,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_OOPSCHE_SHA2011,Pagamentos diretos das famílias,Saúde,% da despesa corrente em saúde,,2016,13.91362041,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_OOPSCHE_SHA2011,Pagamentos diretos das famílias,Saúde,% da despesa corrente em saúde,,2017,14.75731361,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_OOPSCHE_SHA2011,Pagamentos diretos das famílias,Saúde,% da despesa corrente em saúde,,2018,15.8169419,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_OOPSCHE_SHA2011,Pagamentos diretos das famílias,Saúde,% da despesa corrente em saúde,,2019,16.99124498,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_OOPSCHE_SHA2011,Pagamentos diretos das famílias,Saúde,% da despesa corrente em saúde,,2020,11.84764132,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_OOPSCHE_SHA2011,Pagamentos diretos das famílias,Saúde,% da despesa corrente em saúde,,2021,11.65572787,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_OOPSCHE_SHA2011,Pagamentos diretos das famílias,Saúde,% da despesa corrente em saúde,,2022,15.92077652,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_OOPSCHE_SHA2011,Pagamentos diretos das famílias,Saúde,% da despesa corrente em saúde,,2023,16.16949407,,,"OMS, Observatório Global de Saúde",2026-12-30
+GHED_OOPSCHE_SHA2011,Pagamentos diretos das famílias,Saúde,% da despesa corrente em saúde,,2024,21.24457161,,,"OMS, Observatório Global de Saúde",2026-12-30
+HWF_0001,Médicos,Saúde,número,,2004,5.14,,,"OMS, Observatório Global de Saúde",2026-12-30
+HWF_0001,Médicos,Saúde,número,,2015,3.15,,,"OMS, Observatório Global de Saúde",2026-12-30
+HWF_0001,Médicos,Saúde,número,,2019,4.92,,,"OMS, Observatório Global de Saúde",2026-12-30
+HWF_0001,Médicos,Saúde,número,,2022,4.64,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_CONF_CASES,Casos de paludismo confirmados,Saúde,casos,,2000,31975.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_CONF_CASES,Casos de paludismo confirmados,Saúde,casos,,2001,42086.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_CONF_CASES,Casos de paludismo confirmados,Saúde,casos,,2002,50586.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_CONF_CASES,Casos de paludismo confirmados,Saúde,casos,,2003,42656.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_CONF_CASES,Casos de paludismo confirmados,Saúde,casos,,2004,46486.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_CONF_CASES,Casos de paludismo confirmados,Saúde,casos,,2005,18139.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_CONF_CASES,Casos de paludismo confirmados,Saúde,casos,,2006,5146.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_CONF_CASES,Casos de paludismo confirmados,Saúde,casos,,2007,2421.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_CONF_CASES,Casos de paludismo confirmados,Saúde,casos,,2008,6258.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_CONF_CASES,Casos de paludismo confirmados,Saúde,casos,,2009,6182.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_CONF_CASES,Casos de paludismo confirmados,Saúde,casos,,2010,3146.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_CONF_CASES,Casos de paludismo confirmados,Saúde,casos,,2011,8442.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_CONF_CASES,Casos de paludismo confirmados,Saúde,casos,,2012,12550.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_CONF_CASES,Casos de paludismo confirmados,Saúde,casos,,2013,9243.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_CONF_CASES,Casos de paludismo confirmados,Saúde,casos,,2014,1754.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_CONF_CASES,Casos de paludismo confirmados,Saúde,casos,,2015,2058.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_CONF_CASES,Casos de paludismo confirmados,Saúde,casos,,2016,2238.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_CONF_CASES,Casos de paludismo confirmados,Saúde,casos,,2017,2241.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_CONF_CASES,Casos de paludismo confirmados,Saúde,casos,,2018,2940.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_CONF_CASES,Casos de paludismo confirmados,Saúde,casos,,2019,2457.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_CONF_CASES,Casos de paludismo confirmados,Saúde,casos,,2020,1944.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_CONF_CASES,Casos de paludismo confirmados,Saúde,casos,,2021,2730.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_CONF_CASES,Casos de paludismo confirmados,Saúde,casos,,2022,3979.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_CONF_CASES,Casos de paludismo confirmados,Saúde,casos,,2023,2368.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_CONF_CASES,Casos de paludismo confirmados,Saúde,casos,,2024,7118.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_CONF_CASES,Casos de paludismo confirmados,Saúde,casos,,2025,4669.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_EST_INCIDENCE,Incidência estimada do paludismo,Saúde,por 1 000 pessoas em risco,,2000,222.020858504,222.020858504,222.020858504,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_EST_INCIDENCE,Incidência estimada do paludismo,Saúde,por 1 000 pessoas em risco,,2001,287.52177626,287.52177626,287.52177626,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_EST_INCIDENCE,Incidência estimada do paludismo,Saúde,por 1 000 pessoas em risco,,2002,337.417706659,337.417706659,337.417706659,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_EST_INCIDENCE,Incidência estimada do paludismo,Saúde,por 1 000 pessoas em risco,,2003,277.32196029,277.32196029,277.32196029,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_EST_INCIDENCE,Incidência estimada do paludismo,Saúde,por 1 000 pessoas em risco,,2004,294.765543261,294.765543261,294.765543261,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_EST_INCIDENCE,Incidência estimada do paludismo,Saúde,por 1 000 pessoas em risco,,2005,112.219204524,112.219204524,112.219204524,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_EST_INCIDENCE,Incidência estimada do paludismo,Saúde,por 1 000 pessoas em risco,,2006,31.067750154,31.067750154,31.067750154,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_EST_INCIDENCE,Incidência estimada do paludismo,Saúde,por 1 000 pessoas em risco,,2007,14.266436455,14.266436455,14.266436455,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_EST_INCIDENCE,Incidência estimada do paludismo,Saúde,por 1 000 pessoas em risco,,2008,36.008354767,36.008354767,36.008354767,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_EST_INCIDENCE,Incidência estimada do paludismo,Saúde,por 1 000 pessoas em risco,,2009,34.75904258,34.75904258,34.75904258,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_EST_INCIDENCE,Incidência estimada do paludismo,Saúde,por 1 000 pessoas em risco,,2010,17.304540104,17.304540104,17.304540104,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_EST_INCIDENCE,Incidência estimada do paludismo,Saúde,por 1 000 pessoas em risco,,2011,45.472908553,45.472908553,45.472908553,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_EST_INCIDENCE,Incidência estimada do paludismo,Saúde,por 1 000 pessoas em risco,,2012,66.248238219,66.248238219,66.248238219,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_EST_INCIDENCE,Incidência estimada do paludismo,Saúde,por 1 000 pessoas em risco,,2013,47.854742761,47.854742761,47.854742761,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_EST_INCIDENCE,Incidência estimada do paludismo,Saúde,por 1 000 pessoas em risco,,2014,8.914096368,8.914096368,8.914096368,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_EST_INCIDENCE,Incidência estimada do paludismo,Saúde,por 1 000 pessoas em risco,,2015,10.265064331,10.265064331,10.265064331,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_EST_INCIDENCE,Incidência estimada do paludismo,Saúde,por 1 000 pessoas em risco,,2016,10.987392483,10.987392483,10.987392483,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_EST_INCIDENCE,Incidência estimada do paludismo,Saúde,por 1 000 pessoas em risco,,2017,10.817992946,10.817992946,10.817992946,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_EST_INCIDENCE,Incidência estimada do paludismo,Saúde,por 1 000 pessoas em risco,,2018,13.97327142,13.97327142,13.97327142,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_EST_INCIDENCE,Incidência estimada do paludismo,Saúde,por 1 000 pessoas em risco,,2019,11.467159031,11.467159031,11.467159031,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_EST_INCIDENCE,Incidência estimada do paludismo,Saúde,por 1 000 pessoas em risco,,2020,8.890053993,8.890053993,8.890053993,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_EST_INCIDENCE,Incidência estimada do paludismo,Saúde,por 1 000 pessoas em risco,,2021,12.249899757,12.249899757,12.249899757,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_EST_INCIDENCE,Incidência estimada do paludismo,Saúde,por 1 000 pessoas em risco,,2022,17.542696803,17.542696803,17.542696803,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_EST_INCIDENCE,Incidência estimada do paludismo,Saúde,por 1 000 pessoas em risco,,2023,10.170181617,10.170181617,10.170181617,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_EST_INCIDENCE,Incidência estimada do paludismo,Saúde,por 1 000 pessoas em risco,,2024,30.220433394,30.220433394,30.220433394,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_EST_INCIDENCE,Incidência estimada do paludismo,Saúde,por 1 000 pessoas em risco,,2025,19.37949004,19.37949004,19.37949004,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_INDIG,Casos de paludismo autóctones,Saúde,casos,,2000,31975.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_INDIG,Casos de paludismo autóctones,Saúde,casos,,2001,42086.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_INDIG,Casos de paludismo autóctones,Saúde,casos,,2002,50586.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_INDIG,Casos de paludismo autóctones,Saúde,casos,,2003,42656.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_INDIG,Casos de paludismo autóctones,Saúde,casos,,2004,46486.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_INDIG,Casos de paludismo autóctones,Saúde,casos,,2005,18139.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_INDIG,Casos de paludismo autóctones,Saúde,casos,,2006,5146.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_INDIG,Casos de paludismo autóctones,Saúde,casos,,2007,2421.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_INDIG,Casos de paludismo autóctones,Saúde,casos,,2008,6258.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_INDIG,Casos de paludismo autóctones,Saúde,casos,,2009,6182.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_INDIG,Casos de paludismo autóctones,Saúde,casos,,2010,3146.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_INDIG,Casos de paludismo autóctones,Saúde,casos,,2011,8442.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_INDIG,Casos de paludismo autóctones,Saúde,casos,,2012,12550.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_INDIG,Casos de paludismo autóctones,Saúde,casos,,2013,9243.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_INDIG,Casos de paludismo autóctones,Saúde,casos,,2014,1754.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_INDIG,Casos de paludismo autóctones,Saúde,casos,,2015,2056.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_INDIG,Casos de paludismo autóctones,Saúde,casos,,2016,2238.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_INDIG,Casos de paludismo autóctones,Saúde,casos,,2017,2239.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_INDIG,Casos de paludismo autóctones,Saúde,casos,,2018,2937.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_INDIG,Casos de paludismo autóctones,Saúde,casos,,2019,2447.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_INDIG,Casos de paludismo autóctones,Saúde,casos,,2020,1933.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_INDIG,Casos de paludismo autóctones,Saúde,casos,,2021,2719.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_INDIG,Casos de paludismo autóctones,Saúde,casos,,2022,3970.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_INDIG,Casos de paludismo autóctones,Saúde,casos,,2023,2348.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_INDIG,Casos de paludismo autóctones,Saúde,casos,,2024,7118.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MALARIA_INDIG,Casos de paludismo autóctones,Saúde,casos,,2025,4656.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1965,56.124939849,40.665133383,77.22858648,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1966,54.350465731,40.373225458,73.112459293,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1967,52.852920671,40.130968691,69.764289423,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1968,51.639590296,40.148324419,67.121949472,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1969,50.894988555,40.018953544,65.264479221,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1970,50.526388097,40.237587056,64.001355492,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1971,50.608054122,40.713611421,63.373869427,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1972,50.878239452,41.295428055,63.074037435,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1973,51.272649498,41.887903485,63.29003066,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1974,51.727763577,42.414827091,63.45209595,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1975,52.146104209,42.893429279,63.595734771,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1976,52.531858091,43.348183947,63.587437355,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1977,52.833309188,43.778408121,63.598929594,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1978,53.183116606,44.391184098,63.556426401,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1979,53.59641866,45.049013733,63.542869952,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1980,54.090626206,45.761277361,63.759676138,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1981,54.94783255,46.690148143,64.317102123,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1982,55.96030796,47.821834915,65.105950473,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1983,57.170892934,49.322030284,66.296576455,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1984,58.583977268,50.656375216,67.563947793,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1985,59.974868686,52.084707068,68.888099295,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1986,65.154041409,56.776327714,74.602171209,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1987,62.665421633,54.67967482,71.41015179,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1988,63.773802673,55.868607418,72.493568784,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1989,64.75427028,56.949277628,73.41146684,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1990,65.485048913,57.694719365,74.095774357,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1991,66.081281365,58.381362611,74.603419426,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1992,66.193991061,58.483321741,74.75691195,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1993,65.894268772,58.183744482,74.316983527,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1994,65.125115514,57.582869076,73.376344707,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1995,63.741411348,56.366626221,71.885381974,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1996,61.869541709,54.676653053,69.701192424,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1997,59.566159568,52.600236483,67.270980573,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1998,56.832194374,50.178933618,64.302626895,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,1999,53.891765404,47.516001591,61.152020164,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,2000,50.663282016,44.639168623,57.601175195,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,2001,47.396004572,41.569419255,54.113273738,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,2002,44.084282381,38.515743532,50.559711415,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,2003,40.868419882,35.535371929,47.064275932,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,2004,37.758420237,32.655470285,43.740514446,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,2005,34.874627689,29.972312246,40.621458088,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,2006,32.14556349,27.411085543,37.703408068,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,2007,29.6043184,24.97250839,35.074074274,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,2008,27.308373645,22.704927545,32.680756163,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,2009,25.17477026,20.593788311,30.500989855,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,2010,23.172748835,18.633416258,28.565601789,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,2011,21.34369598,16.810802597,26.791370996,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,2012,19.626508757,15.124732833,25.235260296,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,2013,18.063007347,13.530878979,23.899696891,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,2014,16.593816214,12.069819096,22.715459825,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,2015,15.24132044,10.693353233,21.652590399,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,2016,13.987732289,9.416879138,20.770745088,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,2017,12.920440602,8.366280965,20.039273316,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,2018,12.048691724,7.513369268,19.442484726,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,2019,11.327809947,6.844542479,18.886705345,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,2020,10.758691226,6.305558061,18.551547558,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,2021,10.264473046,5.86328379,18.110739891,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,2022,9.892122598,5.494802453,17.727728356,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,2023,9.504809612,5.149365069,17.515452796,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_MONTHS0-11,2024,9.165638273,4.850970265,17.262290008,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1965,61.521132111,44.418851224,85.04456725,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1966,59.664900596,44.141416552,80.470605266,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1967,57.991181945,44.065674112,76.911818515,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1968,56.759338153,43.89994571,74.079164981,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1969,55.941522088,43.926198928,72.015554884,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1970,55.692490276,44.140558307,70.627373634,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1971,55.668468029,44.568350474,69.89843531,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1972,56.021493231,45.246089099,69.695303927,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1973,56.505549201,45.860904127,69.649107134,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1974,57.058296014,46.448319007,70.043269507,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1975,57.440161776,47.021108536,70.211710663,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1976,57.861865947,47.388314391,70.2106336,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1977,58.198250484,47.846182477,70.124873911,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1978,58.530637779,48.53613838,70.185789488,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1979,58.960429072,49.147819356,70.242105428,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1980,59.560713716,50.032477822,70.397375345,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1981,60.434699702,51.097032436,70.945038885,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1982,61.532088684,52.330945111,71.814102324,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1983,62.868634674,53.856550659,73.150934313,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1984,64.335209628,55.387251168,74.539422856,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1985,65.896573311,56.913293208,76.099628683,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1986,71.144134861,61.645459785,81.797979063,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1987,68.666536851,59.698939121,78.696426074,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1988,69.868352496,60.94676775,79.939854379,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1989,71.001268575,62.059056261,80.842152924,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1990,71.760304631,62.91799992,81.612464969,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1991,72.330231255,63.5021276,82.176494725,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1992,72.500952209,63.669518349,82.389406486,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1993,72.087834977,63.402111151,81.876572152,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1994,71.179778361,62.695390091,80.807497928,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1995,69.675185077,61.320440124,79.092638674,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1996,67.676108265,59.513079698,76.863395512,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1997,65.237706201,57.324119049,74.224450329,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1998,62.335561057,54.64639158,71.03190139,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,1999,59.144324737,51.805621948,67.593380185,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,2000,55.666112919,48.76161877,63.741845286,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,2001,52.193464397,45.556778697,59.894850447,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,2002,48.67910541,42.264041477,56.052499404,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,2003,45.187540383,39.106560883,52.289952263,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,2004,41.830030256,35.914050594,48.666031207,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,2005,38.684958089,33.044840937,45.21594644,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,2006,35.666474749,30.256943795,41.965026685,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,2007,32.871048002,27.570172056,39.065316749,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,2008,30.328796489,25.170541308,36.453385734,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,2009,27.959497575,22.801072385,34.068914403,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,2010,25.761835608,20.686507843,31.835696862,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,2011,23.728996539,18.673939173,29.921258703,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,2012,21.834236904,16.79552665,28.184180189,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,2013,20.063479293,14.992021926,26.581606832,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,2014,18.447461881,13.367267592,25.233949086,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,2015,16.923279153,11.821728207,23.954647444,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,2016,15.535621316,10.463095023,23.041025828,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,2017,14.342278161,9.255373561,22.304902217,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,2018,13.34741058,8.315155431,21.584014679,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,2019,12.549460796,7.5689474,20.979775966,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,2020,11.926125704,6.961255946,20.450686044,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,2021,11.356839484,6.469758204,20.003246075,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,2022,10.921844745,6.057321542,19.634482379,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,2023,10.49693812,5.686374391,19.377049124,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_MONTHS0-11,2024,10.101388149,5.336836046,19.078243578,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1965,50.333697932,36.199724321,69.723234118,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1966,48.694540972,35.991918503,65.749528327,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1967,47.30316948,35.725258204,62.970434784,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1968,46.203135313,35.565116586,60.573730053,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1969,45.482663669,35.465704672,58.741042066,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1970,45.18272954,35.691336675,57.670056806,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1971,45.262956411,36.191901045,57.025221885,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1972,45.512961958,36.637292646,56.911959799,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1973,45.809069965,37.101851287,56.950285137,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1974,46.233615079,37.567524997,57.231092318,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1975,46.565921534,38.021027531,57.45861781,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1976,46.930049788,38.455867768,57.488069043,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1977,47.235566739,38.97112733,57.438881839,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1978,47.459368276,39.348824309,57.484168239,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1979,47.9075554,39.906133156,57.404611105,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1980,48.327310711,40.477709815,57.78062328,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1981,49.090979308,41.321608971,58.187393543,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1982,50.052016415,42.333762105,58.887044779,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1983,51.16900558,43.622007415,59.866876477,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1984,52.408573724,44.895607111,61.267927926,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1985,53.693833486,46.206566892,62.470206851,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1986,58.761336154,50.703180062,68.164990238,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1987,56.172796805,48.568553877,64.89292232,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1988,57.24731725,49.542250058,65.871586374,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1989,58.155513015,50.551046743,66.583223096,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1990,58.880475038,51.439461911,67.256276868,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1991,59.444252892,52.05167678,67.819856106,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1992,59.633591707,52.089751471,67.86356742,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1993,59.364691723,51.919617673,67.567017268,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1994,58.71392806,51.354547959,66.984508506,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1995,57.532851305,50.244366956,65.536426393,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1996,55.795267893,48.786204938,63.507856868,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1997,53.642915431,46.82378708,61.198623136,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1998,51.077066466,44.639076535,58.527315707,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,1999,48.357104706,42.189284164,55.432713873,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,2000,45.395817228,39.501290117,52.144393221,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,2001,42.264699759,36.671279218,48.892921108,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,2002,39.30457412,34.0239374,45.611296729,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,2003,36.332169671,31.334426535,42.296334223,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,2004,33.480314403,28.722285286,39.192724658,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,2005,30.846146175,26.228611938,36.300108049,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,2006,28.446636308,24.009941367,33.677499735,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,2007,26.189043482,21.875793402,31.273699361,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,2008,24.116140218,19.888184532,29.090066875,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,2009,22.220095598,18.0254144,27.076192571,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,2010,20.46194349,16.323253441,25.367352294,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,2011,18.790251603,14.735423085,23.794207689,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,2012,17.29738507,13.26730469,22.346147381,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,2013,15.909059715,11.872308297,21.171215296,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,2014,14.62826642,10.575653021,20.131278366,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,2015,13.43908121,9.390800645,19.261671578,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,2016,12.3749811,8.290419786,18.415608649,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,2017,11.417308968,7.386369409,17.811445917,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,2018,10.664059854,6.667374159,17.287252054,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,2019,10.058262667,6.074741816,16.891407867,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,2020,9.573053892,5.58115453,16.442482053,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,2021,9.158396471,5.185550354,16.20601854,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,2022,8.80401317,4.850239715,15.865797789,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,2023,8.455431865,4.566721385,15.658659377,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_MONTHS0-11,2024,8.150680693,4.339849867,15.414136299,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1965,95.395226968,69.118285724,131.264969824,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1966,92.559287256,68.755932858,124.511115603,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1967,90.077739468,68.395594727,118.899947383,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1968,88.023602432,68.435867261,114.414459157,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1969,86.816171874,68.263938116,111.327507996,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1970,86.143383129,68.601813992,109.117106814,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1971,86.243909096,69.382256705,107.998822101,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1972,86.652174091,70.331415937,107.423183887,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1973,87.280598508,71.305097791,107.737591283,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1974,87.956212598,72.120797247,107.891887359,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1975,88.607132303,72.884903304,108.062448196,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1976,89.15162818,73.566047688,107.914012142,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1977,89.617609765,74.258386527,107.878611835,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1978,90.121382112,75.223024145,107.699460936,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1979,90.723635913,76.255287617,107.560175521,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1980,91.474452043,77.388413946,107.826103085,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1981,92.820421535,78.871158899,108.647425275,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1982,94.382480685,80.656157458,109.807492793,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1983,96.24019781,83.027598614,111.602168599,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1984,98.467408834,85.1427684,113.560860495,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1985,100.652807127,87.411145528,115.611433981,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1986,114.750461133,99.995482179,131.390676045,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1987,104.768617938,91.417464542,119.38869499,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1988,106.356519436,93.172907709,120.898603097,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1989,107.715285285,94.732095041,122.116071414,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1990,108.70985484,95.777351797,123.004273622,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1991,109.435291949,96.683680004,123.548557423,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1992,109.409507849,96.6648384,123.562831212,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1993,108.729290238,96.006486737,122.627248502,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1994,107.150273404,94.741024506,120.726010767,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1995,104.659749575,92.550774448,118.031683272,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1996,101.395268045,89.6071595,114.230215605,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1997,97.382565941,85.994229526,109.978899918,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1998,92.719136566,81.864644682,104.906806967,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1999,87.63143221,77.264035444,99.437067414,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2000,82.167203078,72.397118535,93.419282595,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2001,76.665990035,67.241125305,87.531591378,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2002,71.063339464,62.086920995,81.501654138,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2003,65.664055311,57.095347326,75.619053219,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2004,60.50448138,52.327461833,70.090250739,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2005,55.662158739,47.837746596,64.834471307,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2006,51.097604903,43.57182351,59.932184718,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2007,46.876073049,39.541971941,55.536994488,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2008,43.056026047,35.797955765,51.52644778,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2009,39.526051439,32.333607325,47.888567859,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2010,36.237193853,29.138654283,44.670455669,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2011,33.225390432,26.169107744,41.705699069,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2012,30.4232146,23.444974266,39.117387049,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2013,27.894073464,20.89526539,36.907469949,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2014,25.51562286,18.559260153,34.928620309,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2015,23.339987378,16.375400705,33.157966109,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2016,21.330708948,14.360348335,31.674520855,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2017,19.606938734,12.695941521,30.40986111,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2018,18.205813923,11.352851078,29.377982875,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2019,17.05428093,10.304617645,28.434373482,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2020,16.12682109,9.451763657,27.80798167,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2021,15.333191769,8.758642976,27.054038387,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2022,14.719886387,8.176492661,26.379590904,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2023,14.096098277,7.636760655,25.976274545,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2024,13.554487685,7.173795732,25.528118212,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,1990,126.194716258,102.159258071,153.676281761,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,1991,127.047830128,102.46214355,154.326060405,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,1992,127.030759679,102.7355311,154.527937381,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,1993,126.269507072,102.227992813,153.512864806,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,1994,124.651805334,100.969403157,151.040665221,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,1995,122.003807009,98.890318045,147.753251661,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,1996,118.719941387,96.529464125,143.741293217,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,1997,114.386109681,92.946651342,138.992639093,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,1998,109.26971131,88.798397742,132.666825679,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,1999,103.704682764,84.174589642,125.867782147,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,2000,97.477014097,78.934487966,119.084433371,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,2001,91.182984474,73.885363555,111.642871595,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,2002,84.838970385,68.601825464,104.265160826,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,2003,78.704778617,63.543524059,97.081407483,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,2004,72.978410818,58.556072687,90.197026421,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,2005,67.565560389,53.859053605,83.916995616,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,2006,62.541590575,49.64107452,78.124625568,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,2007,57.752944223,45.479469603,72.826464038,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,2008,53.469364686,41.676067539,67.609471096,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,2009,49.373872197,38.055419892,63.228414365,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,2010,45.626395368,34.700158447,59.213871029,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,2011,42.089781767,31.382828209,55.390819623,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,2012,38.767302388,28.228661521,52.263412119,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,2013,35.673913884,25.280754132,49.024102952,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,2014,32.726620386,22.727595092,46.336183828,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,2015,30.043820766,20.180954859,43.957277017,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,2016,27.483934235,17.906546672,41.910621119,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,2017,25.266804267,15.850895125,40.219997034,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,2018,23.487954831,14.226091136,38.832398808,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,2019,22.005340148,12.943176992,37.674184172,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,2020,20.822857923,11.921901023,36.59186477,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,2021,19.801224166,11.013113896,35.73835638,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,2022,18.999745076,10.258150454,34.828674808,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,2023,18.186291799,9.650312462,34.032903756,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ1,2024,17.492217725,9.021304119,33.315196791,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,1990,117.046029111,97.860261754,138.445571114,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,1991,117.773020144,98.500948304,139.195530458,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,1992,117.444835741,98.216452069,139.016041443,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,1993,116.641842434,97.825629972,137.678467043,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,1994,114.839762418,96.359871044,135.324071858,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,1995,112.034450699,93.906160897,131.827443682,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,1996,108.420226335,90.937698919,127.789365507,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,1997,104.214918409,87.090830746,122.686481077,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,1998,99.238881652,82.798129059,116.945796427,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,1999,93.830553207,78.093369684,110.891918969,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,2000,87.898769179,73.107409443,104.538990914,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,2001,82.019636969,68.160135087,97.830408607,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,2002,75.996921446,63.068419011,91.120153972,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,2003,70.187313545,58.136947365,84.6070175,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,2004,64.730593627,53.204370092,78.160572357,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,2005,59.495466211,48.596818759,72.180358161,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,2006,54.743039038,44.25723186,66.721730684,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,2007,50.326072114,40.403357602,61.807285654,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,2008,46.240632013,36.781914964,57.343412861,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,2009,42.496960774,33.361277193,53.161212664,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,2010,38.943609571,30.127599277,49.676644005,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,2011,35.647744048,27.078282132,46.23450084,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,2012,32.594617262,24.194533403,43.10668294,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,2013,29.846411168,21.608009958,40.48843203,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,2014,27.282895259,19.159534914,38.181937804,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,2015,24.900655543,16.935047548,36.059037975,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,2016,22.745039919,14.958563335,34.309009309,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,2017,20.945402668,13.254286767,33.118153793,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,2018,19.443265293,11.868158886,31.928669586,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,2019,18.238579464,10.784460173,30.879270866,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,2020,17.251208615,9.884920438,30.047942299,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,2021,16.417833964,9.151347871,29.286386623,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,2022,15.784961882,8.525143355,28.631023497,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,2023,15.115234008,7.982433283,28.072968443,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ2,2024,14.546812189,7.504205768,27.529491985,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,1990,110.617279414,94.877931467,127.400189331,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,1991,111.301088557,95.496915647,128.183093802,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,1992,111.210887863,95.592858449,127.93385639,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,1993,110.522397049,95.328874572,127.090923806,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,1994,108.918270095,93.895060603,125.440113961,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,1995,106.371398173,91.614944788,122.199348674,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,1996,102.970019216,88.614038917,118.495936625,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,1997,98.764561169,84.938202774,113.846979733,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,1998,93.971539073,80.611425378,108.315184535,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,1999,88.663242184,75.863107764,102.4737599,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,2000,82.947242902,70.640456257,96.15421372,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,2001,77.135915595,65.591282951,89.493205862,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,2002,71.239307644,60.426168402,82.925893176,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,2003,65.61184454,55.473772082,76.907720212,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,2004,60.226175443,50.721768417,70.866882103,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,2005,55.260729908,46.187312861,65.487319219,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,2006,50.549918877,42.005216597,60.409425934,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,2007,46.235197942,38.036546671,55.713893445,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,2008,42.319875705,34.442857311,51.430842786,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,2009,38.747058822,31.152923591,47.557958362,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,2010,35.393178762,27.909159726,44.03955525,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,2011,32.337061062,25.018905276,40.918774424,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,2012,29.561937086,22.305211188,38.277976098,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,2013,27.060381969,19.865052529,36.084386693,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,2014,24.69405076,17.637998898,33.982277971,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,2015,22.569089828,15.546079972,32.236509267,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,2016,20.610939345,13.693886484,30.820537785,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,2017,18.94084968,12.093581282,29.683217995,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,2018,17.573174355,10.8761898,28.530758115,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,2019,16.469315943,9.837247593,27.646281572,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,2020,15.57450366,9.018984376,26.965065522,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,2021,14.814230602,8.402959253,26.24533214,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,2022,14.234480791,7.776380171,25.698927077,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,2023,13.62500517,7.305367251,25.213581242,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ3,2024,13.112348553,6.89135448,24.851439481,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,1990,95.292841894,78.39548972,114.8975976,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,1991,95.929837745,79.040020404,115.437989671,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,1992,95.935355006,78.894568218,115.519759147,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,1993,95.247453408,78.568142102,114.46954524,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,1994,93.612193973,77.119408383,112.357921954,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,1995,91.124487625,75.247339848,109.545323526,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,1996,87.824413133,72.353692659,105.63571438,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,1997,84.262688073,69.207294238,101.53036284,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,1998,80.112193279,65.691915544,96.675918235,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,1999,75.675807979,62.085505338,91.578972035,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,2000,71.284996295,58.374750221,86.265701422,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,2001,66.647001109,54.52851593,80.835376491,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,2002,61.990831722,50.61781518,75.364748969,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,2003,57.293535986,46.670171187,69.909418676,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,2004,52.732439415,42.702190433,64.557982215,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,2005,48.384676157,38.96593378,59.284917108,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,2006,44.138164964,35.427537503,54.401071199,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,2007,40.248332755,31.945916708,50.082963082,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,2008,36.781399955,28.860635929,46.120600106,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,2009,33.620076077,26.045864894,42.595944754,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,2010,30.620833702,23.433785826,39.329292707,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,2011,27.995644833,20.958810104,36.605832707,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,2012,25.528402339,18.643166452,34.008569779,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,2013,23.321764673,16.555238318,31.826747152,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,2014,21.269509432,14.723726991,29.936291728,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,2015,19.36092453,12.955769725,28.315444639,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,2016,17.649709815,11.369820005,26.915210363,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,2017,16.212090087,10.103554041,25.779492536,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,2018,15.055174222,9.127425737,24.891472044,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,2019,14.092112396,8.252393874,24.189946684,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,2020,13.332822116,7.655006252,23.403495432,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,2021,12.67183309,7.040928865,22.804293712,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,2022,12.164189522,6.556695483,22.309131571,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,2023,11.66135785,6.184959329,21.8047146,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ4,2024,11.209139633,5.805836203,21.432159616,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,1990,94.398407523,73.362020833,121.17688986,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,1991,95.124683169,73.845876641,121.822326781,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,1992,95.425700957,74.038524078,122.593079138,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,1993,94.965251227,73.799058891,121.935571963,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,1994,93.729335201,73.014340571,120.234609666,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,1995,91.764604371,71.55815218,117.271369607,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,1996,89.041740155,69.336889565,113.620613945,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,1997,85.284552373,66.377082924,108.934333614,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,1998,81.003357517,63.012410759,103.580300143,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,1999,76.282874916,59.017805947,97.498138538,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,2000,71.227992918,55.189571,91.187604482,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,2001,66.344412028,51.289491485,85.075569615,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,2002,61.250666125,47.300265525,79.116379183,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,2003,56.522803868,43.424941013,73.001943488,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,2004,51.854787599,39.824720987,67.227276197,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,2005,47.604361029,36.276605491,61.982412854,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,2006,43.515311059,33.071333246,56.760310456,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,2007,39.817818208,30.037525396,52.306996902,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,2008,36.468857878,27.227489758,48.346588197,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,2009,33.392289328,24.685608255,44.746802289,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,2010,30.601951861,22.245770819,41.618978992,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,2011,28.056720447,20.034952842,38.816071647,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,2012,25.663813924,18.017028627,36.315728139,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,2013,23.567895626,16.115685806,33.878633382,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,2014,21.605038465,14.339862734,31.866296891,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,2015,19.825446222,12.831894903,30.196795302,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,2016,18.163921428,11.332823118,28.679972395,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,2017,16.669546971,10.086769791,27.368371241,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,2018,15.469500915,9.133709521,26.209847822,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,2019,14.466056698,8.363143728,25.199188249,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,2020,13.652713134,7.671724503,24.41012913,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,2021,12.960837025,7.105375515,23.73127543,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,2022,12.416054663,6.616360992,23.221197289,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,2023,11.892602558,6.174971406,22.668113596,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_WQ5,2024,11.411920324,5.760709402,22.239227938,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1965,100.55117788,72.642887105,138.748914307,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1966,97.64614429,72.286042313,131.88249756,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1967,94.945818036,72.12181246,126.054622139,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1968,92.975774955,72.039814744,120.950519758,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1969,91.683114511,72.064357187,117.462385886,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1970,91.070390522,72.25717646,115.353170985,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1971,91.152852959,72.993970134,114.317406375,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1972,91.578367095,74.026045921,113.805206268,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1973,92.32771437,74.976147409,113.769441136,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1974,93.111464347,75.912123705,114.061825138,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1975,93.732409066,76.663936484,114.372663805,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1976,94.174091399,77.448714566,114.38850287,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1977,94.639047236,78.20723742,114.304789022,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1978,95.162930729,79.156343695,114.088231545,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1979,95.797945383,80.335480912,114.128780219,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1980,96.612916426,81.43867403,114.356128556,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1981,97.971085184,82.940102343,114.916587324,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1982,99.599539147,84.985123878,116.183285275,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1983,101.588000219,87.30456953,118.013973651,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1984,103.83952486,89.558879814,120.129578252,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1985,106.207414158,92.02978035,122.142746493,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1986,120.382345414,104.606837657,138.125524008,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1987,110.401949654,96.140224371,126.323445279,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1988,112.122400168,97.976687426,127.795641004,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1989,113.608550421,99.520822504,128.972756365,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1990,114.611194916,100.778641963,129.764113466,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1991,115.254438996,101.485475854,130.419526553,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1992,115.230392362,101.445672896,130.473664168,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1993,114.441544785,100.973176537,129.697635342,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1994,112.77980212,99.53703169,127.537610175,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1995,110.089839325,97.243825256,124.729295771,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1996,106.644261049,94.072916412,120.970209042,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1997,102.533049614,90.483923578,116.365291732,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1998,97.829456979,86.046513982,111.17491577,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1999,92.511424435,81.15063295,105.345285049,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2000,86.880568083,76.245227875,99.320383375,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2001,81.250258191,71.043829739,93.162111536,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2002,75.597216767,65.679600289,86.949114026,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2003,69.970278464,60.507348618,80.892520859,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2004,64.60614068,55.595691433,74.982959087,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2005,59.539249531,51.018955324,69.551000531,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2006,54.768623615,46.459950755,64.412846142,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2007,50.39548303,42.395567845,59.756263969,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2008,46.365710934,38.502983583,55.658388344,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2009,42.61888514,34.806151083,51.790487015,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2010,39.178412503,31.478267833,48.426123505,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2011,35.996405063,28.335372003,45.21118367,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2012,33.018707286,25.398785468,42.519655593,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2013,30.327210655,22.657550579,40.000922208,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2014,27.807281986,20.120024537,37.866938368,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2015,25.445758646,17.767319319,36.024561053,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2016,23.288748127,15.706805411,34.55697585,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2017,21.438748065,13.877865043,33.18054456,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2018,19.944304816,12.447841857,32.258258641,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2019,18.679980925,11.253897778,31.24121499,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2020,17.73743724,10.383876789,30.458065606,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2021,16.835934301,9.587886628,29.624350281,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2022,16.073001835,8.936388923,28.962532535,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2023,15.412177578,8.357321034,28.494425151,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Homens · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2024,14.8043011,7.866592789,28.060972921,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1965,90.029303567,64.993857425,124.341213282,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1966,87.149004579,64.383138405,117.767961905,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1967,84.78861287,64.188978547,112.360939501,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1968,82.900784136,64.022700204,108.272540094,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1969,81.560011346,63.95094932,105.334480479,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1970,81.009476511,64.478875114,103.27883566,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1971,81.003543984,65.178260368,101.782596952,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1972,81.404703364,65.853942609,101.306833086,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1973,81.980043013,66.840353849,101.598555181,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1974,82.689511923,67.50591313,102.160789386,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1975,83.261294566,68.385124004,102.032063285,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1976,83.757389904,69.118106469,101.942349806,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1977,84.194624437,69.611498533,101.771719382,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1978,84.570718248,70.437783332,101.680932802,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1979,85.206206343,71.411464299,101.730436511,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1980,86.046178944,72.398083424,102.136914096,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1981,87.200621814,73.655075292,102.689062416,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1982,88.795872676,75.497359185,103.846193933,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1983,90.578494868,77.587422632,105.524504984,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1984,92.689381978,79.788307804,107.710430146,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1985,94.782263436,81.871401998,109.725782369,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1986,108.714921884,94.364471961,125.415706416,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1987,98.666706551,85.748234643,113.480050954,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1988,100.278448215,87.468837725,114.794140766,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1989,101.584175648,88.889316742,115.7001565,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1990,102.613488459,90.008432315,116.677323979,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1991,103.209720197,90.691949403,117.21537161,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1992,103.375716801,90.731944347,117.205135045,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1993,102.70443742,90.355651162,116.309222069,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1994,101.278487789,89.188835522,114.660649498,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1995,99.041743023,87.11807231,112.05679744,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1996,95.867428589,84.315109944,108.468162981,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1997,91.908083519,80.689135898,104.252251064,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1998,87.388258854,76.67979507,99.458460189,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,1999,82.458757682,72.399865293,93.86416233,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2000,77.290264897,67.519847049,88.229495886,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2001,71.785577772,62.583265768,82.476482095,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2002,66.388019471,57.689347127,76.690412951,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2003,61.138476412,52.933755744,70.870846159,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2004,56.132850447,48.448821215,65.245267373,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2005,51.50616943,44.044508114,60.10457679,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2006,47.183100429,40.092073912,55.521360863,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2007,43.217265263,36.273859273,51.403475732,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2008,39.533873392,32.775841873,47.534034829,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2009,36.26550998,29.546354266,44.100339884,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2010,33.161299964,26.538357459,41.081324746,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2011,30.295971791,23.828266381,38.243526477,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2012,27.715448325,21.326325074,35.685030579,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2013,25.306127771,18.960263693,33.69114823,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2014,23.104383413,16.7336102,31.797731417,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2015,21.080283025,14.759239328,30.139155773,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2016,19.239492894,12.95247157,28.636203983,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2017,17.684878194,11.465407457,27.551083083,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2018,16.378979217,10.239719877,26.440572453,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2019,15.381985521,9.251174155,25.698612033,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2020,14.504147382,8.455641708,24.954539569,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2021,13.819418038,7.834372914,24.362580768,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2022,13.221355091,7.318822787,23.864598024,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2023,12.65961193,6.840119624,23.486992963,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,Mulheres · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,2024,12.160737768,6.468286701,22.919942289,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000020,Incidência da tuberculose,Saúde,por 100 000 habitantes,,2000,163.0,133.0,197.0,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000020,Incidência da tuberculose,Saúde,por 100 000 habitantes,,2001,156.0,127.0,188.0,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000020,Incidência da tuberculose,Saúde,por 100 000 habitantes,,2002,144.0,117.0,174.0,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000020,Incidência da tuberculose,Saúde,por 100 000 habitantes,,2003,668.0,544.0,805.0,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000020,Incidência da tuberculose,Saúde,por 100 000 habitantes,,2004,169.0,137.0,203.0,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000020,Incidência da tuberculose,Saúde,por 100 000 habitantes,,2005,181.0,147.0,218.0,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000020,Incidência da tuberculose,Saúde,por 100 000 habitantes,,2006,195.0,158.0,234.0,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000020,Incidência da tuberculose,Saúde,por 100 000 habitantes,,2007,113.0,92.0,136.0,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000020,Incidência da tuberculose,Saúde,por 100 000 habitantes,,2008,79.0,64.0,95.0,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000020,Incidência da tuberculose,Saúde,por 100 000 habitantes,,2009,87.0,71.0,105.0,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000020,Incidência da tuberculose,Saúde,por 100 000 habitantes,,2010,131.0,107.0,158.0,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000020,Incidência da tuberculose,Saúde,por 100 000 habitantes,,2011,144.0,117.0,173.0,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000020,Incidência da tuberculose,Saúde,por 100 000 habitantes,,2012,119.0,97.0,143.0,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000020,Incidência da tuberculose,Saúde,por 100 000 habitantes,,2013,150.0,122.0,181.0,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000020,Incidência da tuberculose,Saúde,por 100 000 habitantes,,2014,157.0,128.0,189.0,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000020,Incidência da tuberculose,Saúde,por 100 000 habitantes,,2015,171.0,139.0,206.0,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000020,Incidência da tuberculose,Saúde,por 100 000 habitantes,,2016,176.0,143.0,212.0,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000020,Incidência da tuberculose,Saúde,por 100 000 habitantes,,2017,126.0,102.0,151.0,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000020,Incidência da tuberculose,Saúde,por 100 000 habitantes,,2018,123.0,100.0,148.0,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000020,Incidência da tuberculose,Saúde,por 100 000 habitantes,,2019,113.0,92.0,136.0,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000020,Incidência da tuberculose,Saúde,por 100 000 habitantes,,2020,96.0,78.0,116.0,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000020,Incidência da tuberculose,Saúde,por 100 000 habitantes,,2021,81.0,66.0,98.0,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000020,Incidência da tuberculose,Saúde,por 100 000 habitantes,,2022,73.0,59.0,88.0,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000020,Incidência da tuberculose,Saúde,por 100 000 habitantes,,2023,76.0,62.0,92.0,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000020,Incidência da tuberculose,Saúde,por 100 000 habitantes,,2024,91.0,74.0,109.0,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000020,Incidência da tuberculose,Saúde,por 100 000 habitantes,,2025,101.0,82.0,122.0,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,1985,158.6579165,109.2183465,232.9087799,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,1986,174.688904,109.0895618,282.9826604,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,1987,160.9395637,112.2559124,231.9466411,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,1988,156.6771002,110.8613698,225.5417106,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,1989,166.6154983,105.9158749,262.8970665,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,1990,163.9993018,116.6440856,231.4857566,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,1991,165.7073065,117.1446947,233.0229208,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,1992,163.6223453,115.7659489,231.9011109,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,1993,166.2017484,117.117821,236.4474048,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,1994,167.8773799,117.9012124,241.8989936,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,1995,171.9519389,119.9337961,249.2200644,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,1996,170.9747938,118.8000502,249.5969889,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,1997,173.1607086,120.3881801,254.0937979,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,1998,175.4058201,120.2236337,256.0168245,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,1999,178.6715715,121.8657206,259.2185175,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,2000,180.1489483,122.2150813,262.3624384,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,2001,178.3878939,120.3571012,261.7545376,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,2002,178.580239,119.8193646,263.8290917,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,2003,178.4907609,119.2572314,263.2365976,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,2004,177.4561405,115.926693,262.5522731,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,2005,181.1283194,117.5941272,269.3213597,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,2006,176.8524435,114.4148806,265.5806178,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,2007,173.8525818,111.5728567,261.9640343,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,2008,173.5758363,110.5412917,265.3545711,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,2009,171.7542826,108.0475241,264.8616759,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,2010,169.6717826,105.7058507,265.1736824,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,2011,164.3310125,101.4855622,258.5048282,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,2012,158.4401168,96.48825737,253.487313,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,2013,149.730993,89.9755917,244.0859083,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,2014,138.4267823,82.88798356,227.5502546,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,2015,127.8140542,75.08397554,211.9302209,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,2016,119.4160207,69.60248223,202.6329323,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,2017,110.1970337,63.73064917,188.2619203,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,2018,100.2735464,57.70362784,174.171786,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,2019,94.77671845,53.56042128,165.9815555,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,2020,92.43941151,51.22284877,154.7091212,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,2021,97.68470729,53.98536387,165.9166974,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,2022,82.46700036,44.59586048,142.3625338,"OMS, Observatório Global de Saúde",2026-12-30
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,,2023,75.3639749,41.75139629,137.7529511,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,1980,1.6280252,0.77560623,2.9218493,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,1981,1.7298939,0.86644217,3.0074459,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,1982,1.836044,0.95997769,3.0977173,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,1983,1.9428411,1.0528739,3.1798121,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,1984,2.0553533,1.1564325,3.2957181,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,1985,2.1724198,1.2630156,3.4069058,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,1986,2.2926962,1.3715155,3.5159688,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,1987,2.4190076,1.4925779,3.6041729,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,1988,2.56494,1.6404852,3.7550036,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,1989,2.7329873,1.8041991,3.9199166,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,1990,2.9132267,1.9667942,4.0959232,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,1991,3.1086016,2.1452514,4.3043606,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,1992,3.3195619,2.3422765,4.5197092,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,1993,3.5444409,2.5520638,4.7393426,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,1994,3.78461,2.7739052,4.9842842,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,1995,4.0378116,3.0204242,5.2418213,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,1996,4.3050777,3.277899,5.529559,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,1997,4.5897007,3.5358038,5.8154784,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,1998,4.8910573,3.8266022,6.1144348,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,1999,5.2064076,4.1344989,6.4217441,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,2000,5.5277951,4.4542838,6.7370184,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,2001,5.8693871,4.8054375,7.0595548,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,2002,6.2391125,5.1691249,7.4218787,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,2003,6.6262729,5.5586666,7.7859558,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,2004,7.0285328,5.9702575,8.1656903,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,2005,7.4402682,6.3793726,8.5780472,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,2006,7.8544624,6.8055756,8.9911342,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,2007,8.2648508,7.2198473,9.3712516,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,2008,8.6641811,7.6181598,9.7621746,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,2009,9.0498038,8.0172062,10.148405,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,2010,9.4254516,8.3779976,10.512784,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,2011,9.7956248,8.735171,10.890915,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,2012,10.181776,9.1035172,11.292884,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,2013,10.596623,9.4698161,11.734711,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,2014,11.039317,9.8733403,12.224103,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,2015,11.515561,10.27125,12.771007,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,2016,12.019222,10.696256,13.370821,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,2017,12.540956,11.128939,13.987085,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,2018,13.07625,11.551518,14.665978,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,2019,13.622588,11.95492,15.401244,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,2020,14.157259,12.346371,16.110168,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,2021,14.689538,12.708405,16.835314,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,2022,15.234399,13.039985,17.60838,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,2023,15.775804,13.366678,18.431477,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Ambos os sexos · AGEGROUP_YEARS18-PLUS,2024,16.32399,13.699631,19.274919,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,1980,0.5775678,0.15560668,1.4863682,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,1981,0.62145707,0.18121522,1.5094886,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,1982,0.66802232,0.21110219,1.5577363,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,1983,0.71564605,0.24598343,1.5996799,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,1984,0.7672823,0.28330351,1.6394105,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,1985,0.82210358,0.32378954,1.6871851,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,1986,0.88040987,0.36963399,1.7499909,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,1987,0.9436341,0.41711205,1.8299645,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,1988,1.0184116,0.47429982,1.9053131,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,1989,1.1066066,0.54205195,2.0203166,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,1990,1.2039295,0.61785779,2.1151595,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,1991,1.3120017,0.700999,2.2372991,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,1992,1.4312456,0.79441974,2.3706831,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,1993,1.560258,0.88619571,2.5221558,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,1994,1.6990894,0.99873757,2.6785053,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,1995,1.8454164,1.1152752,2.8399918,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,1996,2.0006269,1.2478637,3.0034566,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,1997,2.1662017,1.3788325,3.2022137,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,1998,2.3416117,1.527395,3.3904165,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,1999,2.5252726,1.691794,3.5808291,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,2000,2.7139632,1.8552583,3.7740774,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,2001,2.9192057,2.0479688,3.9866943,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,2002,3.1502679,2.2576259,4.2313252,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,2003,3.400122,2.4918629,4.5116927,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,2004,3.6645357,2.7297614,4.7895029,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,2005,3.9372075,2.9842723,5.0702531,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,2006,4.2117402,3.2496274,5.3507224,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,2007,4.4823229,3.5165615,5.6235384,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,2008,4.742543,3.771897,5.8763422,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,2009,4.9878553,4.0001966,6.1187319,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,2010,5.2172571,4.2107671,6.3625671,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,2011,5.4298524,4.4087104,6.5876715,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,2012,5.643177,4.5701616,6.8419486,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,2013,5.8700629,4.758741,7.100141,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,2014,6.110983,4.9485236,7.4110292,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,2015,6.3723274,5.1355403,7.7498876,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,2016,6.6509046,5.3351674,8.1262097,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,2017,6.943135,5.510911,8.5481778,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,2018,7.2479978,5.6897808,8.9847878,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,2019,7.5699307,5.8604162,9.5318198,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,2020,7.8803733,5.9752576,10.045524,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,2021,8.1914328,6.0993508,10.601191,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,2022,8.5167937,6.2042687,11.23042,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,2023,8.8391222,6.2281836,11.891115,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Homens · AGEGROUP_YEARS18-PLUS,2024,9.1717489,6.3056044,12.635309,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,1980,2.6907977,1.1282789,5.2256178,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,1981,2.8438088,1.2543168,5.3366967,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,1982,3.002161,1.3968172,5.488329,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,1983,3.1620603,1.5398205,5.6304753,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,1984,3.3302411,1.6962871,5.7721797,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,1985,3.5057195,1.8661039,5.8840096,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,1986,3.6863223,2.0347774,6.0593754,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,1987,3.8760748,2.222408,6.1918449,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,1988,4.0898118,2.418318,6.3559324,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,1989,4.3298423,2.6305964,6.6253535,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,1990,4.5840535,2.8528897,6.8723284,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,1991,4.8558719,3.0906195,7.1262814,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,1992,5.1469881,3.3676047,7.4008293,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,1993,5.4568909,3.658611,7.7161796,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,1994,5.7875834,3.9639533,8.0446586,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,1995,6.1367359,4.2832937,8.3780281,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,1996,6.5052971,4.6363574,8.7680757,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,1997,6.8974525,5.0228544,9.1584146,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,1998,7.3118724,5.4151345,9.548787,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,1999,7.74488,5.8522966,9.9553049,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,2000,8.1848308,6.2994093,10.366366,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,2001,8.6503439,6.7716569,10.815805,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,2002,9.156882,7.2913073,11.257548,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,2003,9.6892156,7.8330182,11.765803,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,2004,10.237724,8.3855845,12.255177,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,2005,10.796617,8.9583218,12.765257,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,2006,11.357766,9.5339805,13.274007,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,2007,11.914618,10.096705,13.786805,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,2008,12.459642,10.660218,14.329855,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,2009,12.991966,11.195689,14.825419,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,2010,13.518907,11.73956,15.329313,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,2011,14.050594,12.278257,15.861273,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,2012,14.618535,12.822261,16.499609,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,2013,15.233973,13.359646,17.173578,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,2014,15.887699,13.948923,17.900145,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,2015,16.585308,14.52871,18.752593,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,2016,17.318097,15.126233,19.662729,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,2017,18.07173,15.723887,20.625284,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,2018,18.83671,16.267887,21.637589,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,2019,19.601801,16.805583,22.606023,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,2020,20.338686,17.275631,23.627061,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,2021,21.062396,17.70073,24.736811,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,2022,21.799646,18.106331,25.791413,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,2023,22.530615,18.484955,26.976368,"OMS, Observatório Global de Saúde",2026-12-30
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,Mulheres · AGEGROUP_YEARS18-PLUS,2024,23.267196,18.866546,28.111663,"OMS, Observatório Global de Saúde",2026-12-30
+UHC_INDEX_REPORTED,Índice de cobertura universal de saúde,Saúde,índice 0–100,,2000,41.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+UHC_INDEX_REPORTED,Índice de cobertura universal de saúde,Saúde,índice 0–100,,2001,42.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+UHC_INDEX_REPORTED,Índice de cobertura universal de saúde,Saúde,índice 0–100,,2002,43.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+UHC_INDEX_REPORTED,Índice de cobertura universal de saúde,Saúde,índice 0–100,,2003,44.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+UHC_INDEX_REPORTED,Índice de cobertura universal de saúde,Saúde,índice 0–100,,2004,45.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+UHC_INDEX_REPORTED,Índice de cobertura universal de saúde,Saúde,índice 0–100,,2005,47.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+UHC_INDEX_REPORTED,Índice de cobertura universal de saúde,Saúde,índice 0–100,,2006,48.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+UHC_INDEX_REPORTED,Índice de cobertura universal de saúde,Saúde,índice 0–100,,2007,48.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+UHC_INDEX_REPORTED,Índice de cobertura universal de saúde,Saúde,índice 0–100,,2008,49.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+UHC_INDEX_REPORTED,Índice de cobertura universal de saúde,Saúde,índice 0–100,,2009,50.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+UHC_INDEX_REPORTED,Índice de cobertura universal de saúde,Saúde,índice 0–100,,2010,51.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+UHC_INDEX_REPORTED,Índice de cobertura universal de saúde,Saúde,índice 0–100,,2011,51.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+UHC_INDEX_REPORTED,Índice de cobertura universal de saúde,Saúde,índice 0–100,,2012,51.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+UHC_INDEX_REPORTED,Índice de cobertura universal de saúde,Saúde,índice 0–100,,2013,51.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+UHC_INDEX_REPORTED,Índice de cobertura universal de saúde,Saúde,índice 0–100,,2014,51.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+UHC_INDEX_REPORTED,Índice de cobertura universal de saúde,Saúde,índice 0–100,,2015,52.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+UHC_INDEX_REPORTED,Índice de cobertura universal de saúde,Saúde,índice 0–100,,2016,53.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+UHC_INDEX_REPORTED,Índice de cobertura universal de saúde,Saúde,índice 0–100,,2017,53.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+UHC_INDEX_REPORTED,Índice de cobertura universal de saúde,Saúde,índice 0–100,,2018,58.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+UHC_INDEX_REPORTED,Índice de cobertura universal de saúde,Saúde,índice 0–100,,2019,58.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+UHC_INDEX_REPORTED,Índice de cobertura universal de saúde,Saúde,índice 0–100,,2020,58.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+UHC_INDEX_REPORTED,Índice de cobertura universal de saúde,Saúde,índice 0–100,,2021,59.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+UHC_INDEX_REPORTED,Índice de cobertura universal de saúde,Saúde,índice 0–100,,2022,60.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+UHC_INDEX_REPORTED,Índice de cobertura universal de saúde,Saúde,índice 0–100,,2023,60.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Ambos os sexos,2000,63.3,60.9,65.7,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Ambos os sexos,2001,64.1,61.8,66.5,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Ambos os sexos,2002,65.0,62.6,67.3,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Ambos os sexos,2003,65.6,63.3,67.9,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Ambos os sexos,2004,66.2,63.9,68.4,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Ambos os sexos,2005,66.8,64.7,69.0,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Ambos os sexos,2006,67.4,65.2,69.5,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Ambos os sexos,2007,67.8,65.8,69.9,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Ambos os sexos,2008,68.3,66.3,70.4,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Ambos os sexos,2009,69.0,67.0,71.0,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Ambos os sexos,2010,69.3,67.3,71.2,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Ambos os sexos,2011,69.5,67.6,71.4,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Ambos os sexos,2012,69.8,68.0,71.7,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Ambos os sexos,2013,70.4,68.6,72.2,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Ambos os sexos,2014,70.8,69.1,72.6,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Ambos os sexos,2015,71.3,69.6,73.1,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Ambos os sexos,2016,71.8,70.1,73.6,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Ambos os sexos,2017,72.2,70.4,74.0,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Ambos os sexos,2018,72.4,70.6,74.3,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Ambos os sexos,2019,72.7,70.8,74.5,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Ambos os sexos,2020,73.0,71.2,74.9,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Ambos os sexos,2021,72.2,70.1,74.3,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Ambos os sexos,2022,72.0,69.5,74.5,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Ambos os sexos,2023,72.9,70.2,75.8,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Homens,2000,62.7,60.2,65.2,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Homens,2001,63.4,61.0,65.8,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Homens,2002,64.2,61.8,66.5,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Homens,2003,64.7,62.4,67.0,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Homens,2004,65.2,63.0,67.5,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Homens,2005,65.7,63.5,67.9,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Homens,2006,66.2,64.0,68.4,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Homens,2007,66.6,64.5,68.8,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Homens,2008,67.0,64.9,69.0,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Homens,2009,67.8,65.8,69.9,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Homens,2010,68.1,66.2,70.2,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Homens,2011,68.2,66.3,70.2,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Homens,2012,68.4,66.5,70.3,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Homens,2013,69.0,67.1,70.8,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Homens,2014,69.4,67.6,71.2,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Homens,2015,69.9,68.2,71.8,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Homens,2016,70.5,68.7,72.3,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Homens,2017,70.9,69.1,72.8,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Homens,2018,71.2,69.3,73.1,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Homens,2019,71.4,69.5,73.4,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Homens,2020,71.7,69.8,73.6,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Homens,2021,70.9,68.8,73.1,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Homens,2022,70.7,68.2,73.3,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Homens,2023,71.6,68.8,74.7,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Mulheres,2000,63.8,61.5,66.2,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Mulheres,2001,64.8,62.5,67.2,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Mulheres,2002,65.7,63.4,68.0,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Mulheres,2003,66.4,64.2,68.6,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Mulheres,2004,67.1,64.9,69.2,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Mulheres,2005,67.9,65.8,70.0,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Mulheres,2006,68.5,66.4,70.5,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Mulheres,2007,69.0,67.0,71.0,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Mulheres,2008,69.6,67.7,71.6,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Mulheres,2009,70.1,68.2,72.0,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Mulheres,2010,70.4,68.5,72.3,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Mulheres,2011,70.7,68.9,72.5,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Mulheres,2012,71.3,69.5,73.1,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Mulheres,2013,71.8,70.1,73.6,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Mulheres,2014,72.2,70.5,73.9,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Mulheres,2015,72.7,71.0,74.5,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Mulheres,2016,73.1,71.4,74.8,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Mulheres,2017,73.5,71.8,75.2,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Mulheres,2018,73.7,72.0,75.4,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Mulheres,2019,73.9,72.1,75.7,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Mulheres,2020,74.3,72.6,76.1,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Mulheres,2021,73.5,71.5,75.5,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Mulheres,2022,73.2,70.9,75.7,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,Mulheres,2023,74.3,71.6,77.0,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Ambos os sexos,2000,55.1,50.9,59.2,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Ambos os sexos,2001,55.9,51.6,59.9,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Ambos os sexos,2002,56.6,52.3,60.6,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Ambos os sexos,2003,57.1,52.9,61.1,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Ambos os sexos,2004,57.6,53.4,61.6,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Ambos os sexos,2005,58.2,54.0,62.1,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Ambos os sexos,2006,58.7,54.5,62.6,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Ambos os sexos,2007,59.1,55.0,63.0,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Ambos os sexos,2008,59.5,55.4,63.4,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Ambos os sexos,2009,60.1,56.0,64.0,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Ambos os sexos,2010,60.4,56.3,64.2,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Ambos os sexos,2011,60.6,56.6,64.4,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Ambos os sexos,2012,61.0,57.0,64.7,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Ambos os sexos,2013,61.4,57.5,65.2,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Ambos os sexos,2014,61.8,57.9,65.5,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Ambos os sexos,2015,62.3,58.3,66.0,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Ambos os sexos,2016,62.7,58.7,66.4,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Ambos os sexos,2017,63.0,59.0,66.8,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Ambos os sexos,2018,63.2,59.2,67.0,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Ambos os sexos,2019,63.4,59.3,67.2,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Ambos os sexos,2020,63.3,59.2,67.2,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Ambos os sexos,2021,62.4,58.1,66.6,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Ambos os sexos,2022,62.4,57.8,66.8,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Ambos os sexos,2023,63.3,58.5,68.0,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Homens,2000,55.4,51.2,59.3,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Homens,2001,56.0,51.9,59.9,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Homens,2002,56.6,52.5,60.5,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Homens,2003,57.1,53.1,61.0,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Homens,2004,57.6,53.6,61.4,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Homens,2005,58.1,54.1,61.8,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Homens,2006,58.5,54.5,62.2,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Homens,2007,58.9,55.0,62.6,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Homens,2008,59.2,55.3,62.8,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Homens,2009,59.9,56.0,63.6,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Homens,2010,60.3,56.4,63.9,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Homens,2011,60.4,56.6,63.9,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Homens,2012,60.6,56.8,64.1,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Homens,2013,61.1,57.3,64.6,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Homens,2014,61.4,57.7,64.9,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Homens,2015,61.9,58.1,65.4,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Homens,2016,62.3,58.6,65.9,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Homens,2017,62.7,58.9,66.3,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Homens,2018,62.9,59.1,66.5,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Homens,2019,63.1,59.3,66.8,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Homens,2020,63.1,59.2,66.7,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Homens,2021,62.2,58.1,66.1,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Homens,2022,62.2,57.9,66.4,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Homens,2023,63.0,58.5,67.6,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Mulheres,2000,55.0,50.5,59.2,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Mulheres,2001,55.8,51.3,60.0,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Mulheres,2002,56.5,52.0,60.7,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Mulheres,2003,57.1,52.7,61.2,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Mulheres,2004,57.6,53.2,61.7,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Mulheres,2005,58.3,53.9,62.4,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Mulheres,2006,58.8,54.4,62.9,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Mulheres,2007,59.3,54.9,63.4,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Mulheres,2008,59.8,55.5,63.9,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Mulheres,2009,60.3,55.9,64.3,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Mulheres,2010,60.5,56.3,64.6,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Mulheres,2011,60.8,56.6,64.8,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Mulheres,2012,61.3,57.1,65.3,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Mulheres,2013,61.8,57.6,65.8,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Mulheres,2014,62.2,58.0,66.1,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Mulheres,2015,62.6,58.4,66.6,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Mulheres,2016,62.9,58.7,66.9,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Mulheres,2017,63.3,59.0,67.2,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Mulheres,2018,63.5,59.2,67.5,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Mulheres,2019,63.6,59.3,67.7,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Mulheres,2020,63.5,59.2,67.6,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Mulheres,2021,62.6,58.0,66.9,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Mulheres,2022,62.5,57.7,67.1,"OMS, Observatório Global de Saúde",2026-12-30
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,Mulheres,2023,63.5,58.6,68.4,"OMS, Observatório Global de Saúde",2026-12-30
+WHS4_100,Cobertura vacinal DTP3 (1 ano),Saúde,%,,2000,82.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS4_100,Cobertura vacinal DTP3 (1 ano),Saúde,%,,2001,92.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS4_100,Cobertura vacinal DTP3 (1 ano),Saúde,%,,2002,92.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS4_100,Cobertura vacinal DTP3 (1 ano),Saúde,%,,2003,94.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS4_100,Cobertura vacinal DTP3 (1 ano),Saúde,%,,2004,96.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS4_100,Cobertura vacinal DTP3 (1 ano),Saúde,%,,2005,97.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS4_100,Cobertura vacinal DTP3 (1 ano),Saúde,%,,2006,97.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS4_100,Cobertura vacinal DTP3 (1 ano),Saúde,%,,2007,97.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS4_100,Cobertura vacinal DTP3 (1 ano),Saúde,%,,2008,99.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS4_100,Cobertura vacinal DTP3 (1 ano),Saúde,%,,2009,98.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS4_100,Cobertura vacinal DTP3 (1 ano),Saúde,%,,2010,98.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS4_100,Cobertura vacinal DTP3 (1 ano),Saúde,%,,2011,96.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS4_100,Cobertura vacinal DTP3 (1 ano),Saúde,%,,2012,96.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS4_100,Cobertura vacinal DTP3 (1 ano),Saúde,%,,2013,97.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS4_100,Cobertura vacinal DTP3 (1 ano),Saúde,%,,2014,95.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS4_100,Cobertura vacinal DTP3 (1 ano),Saúde,%,,2015,96.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS4_100,Cobertura vacinal DTP3 (1 ano),Saúde,%,,2016,96.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS4_100,Cobertura vacinal DTP3 (1 ano),Saúde,%,,2017,95.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS4_100,Cobertura vacinal DTP3 (1 ano),Saúde,%,,2018,95.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS4_100,Cobertura vacinal DTP3 (1 ano),Saúde,%,,2019,95.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS4_100,Cobertura vacinal DTP3 (1 ano),Saúde,%,,2020,96.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS4_100,Cobertura vacinal DTP3 (1 ano),Saúde,%,,2021,97.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS4_100,Cobertura vacinal DTP3 (1 ano),Saúde,%,,2022,92.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS4_100,Cobertura vacinal DTP3 (1 ano),Saúde,%,,2023,87.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS4_100,Cobertura vacinal DTP3 (1 ano),Saúde,%,,2024,87.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS4_100,Cobertura vacinal DTP3 (1 ano),Saúde,%,,2025,87.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS8_110,"Cobertura vacinal contra o sarampo, 1.ª dose (1 ano)",Saúde,%,,2000,69.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS8_110,"Cobertura vacinal contra o sarampo, 1.ª dose (1 ano)",Saúde,%,,2001,75.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS8_110,"Cobertura vacinal contra o sarampo, 1.ª dose (1 ano)",Saúde,%,,2002,85.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS8_110,"Cobertura vacinal contra o sarampo, 1.ª dose (1 ano)",Saúde,%,,2003,87.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS8_110,"Cobertura vacinal contra o sarampo, 1.ª dose (1 ano)",Saúde,%,,2004,91.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS8_110,"Cobertura vacinal contra o sarampo, 1.ª dose (1 ano)",Saúde,%,,2005,88.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS8_110,"Cobertura vacinal contra o sarampo, 1.ª dose (1 ano)",Saúde,%,,2006,85.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS8_110,"Cobertura vacinal contra o sarampo, 1.ª dose (1 ano)",Saúde,%,,2007,86.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS8_110,"Cobertura vacinal contra o sarampo, 1.ª dose (1 ano)",Saúde,%,,2008,93.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS8_110,"Cobertura vacinal contra o sarampo, 1.ª dose (1 ano)",Saúde,%,,2009,90.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS8_110,"Cobertura vacinal contra o sarampo, 1.ª dose (1 ano)",Saúde,%,,2010,92.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS8_110,"Cobertura vacinal contra o sarampo, 1.ª dose (1 ano)",Saúde,%,,2011,91.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS8_110,"Cobertura vacinal contra o sarampo, 1.ª dose (1 ano)",Saúde,%,,2012,92.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS8_110,"Cobertura vacinal contra o sarampo, 1.ª dose (1 ano)",Saúde,%,,2013,91.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS8_110,"Cobertura vacinal contra o sarampo, 1.ª dose (1 ano)",Saúde,%,,2014,92.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS8_110,"Cobertura vacinal contra o sarampo, 1.ª dose (1 ano)",Saúde,%,,2015,93.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS8_110,"Cobertura vacinal contra o sarampo, 1.ª dose (1 ano)",Saúde,%,,2016,93.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS8_110,"Cobertura vacinal contra o sarampo, 1.ª dose (1 ano)",Saúde,%,,2017,90.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS8_110,"Cobertura vacinal contra o sarampo, 1.ª dose (1 ano)",Saúde,%,,2018,95.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS8_110,"Cobertura vacinal contra o sarampo, 1.ª dose (1 ano)",Saúde,%,,2019,95.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS8_110,"Cobertura vacinal contra o sarampo, 1.ª dose (1 ano)",Saúde,%,,2020,86.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS8_110,"Cobertura vacinal contra o sarampo, 1.ª dose (1 ano)",Saúde,%,,2021,77.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS8_110,"Cobertura vacinal contra o sarampo, 1.ª dose (1 ano)",Saúde,%,,2022,82.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS8_110,"Cobertura vacinal contra o sarampo, 1.ª dose (1 ano)",Saúde,%,,2023,87.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS8_110,"Cobertura vacinal contra o sarampo, 1.ª dose (1 ano)",Saúde,%,,2024,87.0,,,"OMS, Observatório Global de Saúde",2026-12-30
+WHS8_110,"Cobertura vacinal contra o sarampo, 1.ª dose (1 ano)",Saúde,%,,2025,87.0,,,"OMS, Observatório Global de Saúde",2026-12-30

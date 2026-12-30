@@ -1,0 +1,19 @@
+indicador_codigo,indicador_nome,tema,unidade,primeiro_ano,ultimo_ano,anos_com_dados,desagregacoes,ultimo_valor,ultimo_valor_refere,observacao
+CR.1,Taxa de conclusão do ensino primário,Educação,%,2000,2019,4,1,87.1498,total,
+CR.2,Taxa de conclusão do 1.º ciclo do secundário,Educação,%,2000,2019,4,1,60.0115,total,
+CR.3,Taxa de conclusão do 2.º ciclo do secundário,Educação,%,2000,2014,3,1,8.3948,total,
+ROFST.1.CP,"Crianças fora da escola, idade do primário",Educação,%,1983,2025,25,1,14.4151,total,
+ROFST.2.CP,"Adolescentes fora da escola, idade do 1.º ciclo do secundário",Educação,%,2003,2021,15,1,6.1482,total,
+GER.02,Taxa bruta de escolarização no pré-escolar,Educação,%,,,0,0,,,sem valores para STP
+GER.1,Taxa bruta de escolarização no primário,Educação,%,1971,2025,42,1,97.6945,total,
+GER.2T3,Taxa bruta de escolarização no secundário,Educação,%,1971,2025,27,1,76.7185,total,
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,1970,2025,51,1,7.6299,total,
+PTRHC.1,Alunos por professor no primário,Educação,alunos,1971,2025,31,1,23.8118,total,
+PTRHC.2T3,Alunos por professor no secundário,Educação,alunos,1971,2016,8,1,24.8205,total,
+TRTP.1,Professores do primário com formação mínima exigida,Educação,%,2009,2025,9,1,64.2215,total,
+LR.AG15T99,Taxa de alfabetização de adultos (15+ anos),Educação,%,1981,2019,5,1,87.44,total,
+LR.AG15T24,Taxa de alfabetização de jovens (15–24 anos),Educação,%,1981,2019,5,1,95.49,total,
+XGDP.FSGOV,Despesa pública em educação,Educação,% do PIB,2002,2024,23,1,4.1928,total,
+XGOVEXP.IMF,Despesa pública em educação,Educação,% da despesa pública total,2002,2024,23,1,18.0867,total,
+GPI.GER.1,"Índice de paridade de género, escolarização no primário",Género e inclusão,índice,,,0,0,,,sem valores para STP
+GPI.GER.2T3,"Índice de paridade de género, escolarização no secundário",Género e inclusão,índice,,,0,0,,,sem valores para STP

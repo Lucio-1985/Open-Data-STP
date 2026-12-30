@@ -1,0 +1,276 @@
+indicador_codigo,indicador_nome,tema,unidade,desagregacao,ano,valor,limite_inferior,limite_superior,fonte_original,data_extracao
+CR.1,Taxa de conclusão do ensino primário,Educação,%,,2000,50.01,,,UNESCO UIS,2026-12-30
+CR.1,Taxa de conclusão do ensino primário,Educação,%,,2009,67.3168,,,UNESCO UIS,2026-12-30
+CR.1,Taxa de conclusão do ensino primário,Educação,%,,2014,82.8772,,,UNESCO UIS,2026-12-30
+CR.1,Taxa de conclusão do ensino primário,Educação,%,,2019,87.1498,,,UNESCO UIS,2026-12-30
+CR.2,Taxa de conclusão do 1.º ciclo do secundário,Educação,%,,2000,27.76,,,UNESCO UIS,2026-12-30
+CR.2,Taxa de conclusão do 1.º ciclo do secundário,Educação,%,,2009,28.9795,,,UNESCO UIS,2026-12-30
+CR.2,Taxa de conclusão do 1.º ciclo do secundário,Educação,%,,2014,33.8351,,,UNESCO UIS,2026-12-30
+CR.2,Taxa de conclusão do 1.º ciclo do secundário,Educação,%,,2019,60.0115,,,UNESCO UIS,2026-12-30
+CR.3,Taxa de conclusão do 2.º ciclo do secundário,Educação,%,,2000,6.4,,,UNESCO UIS,2026-12-30
+CR.3,Taxa de conclusão do 2.º ciclo do secundário,Educação,%,,2009,9.3777,,,UNESCO UIS,2026-12-30
+CR.3,Taxa de conclusão do 2.º ciclo do secundário,Educação,%,,2014,8.3948,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,1971,101.3714,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,1972,111.6931,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,1973,131.6714,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,1974,104.1311,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,1975,105.4466,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,1976,133.7013,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,1977,113.7838,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,1978,128.5118,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,1980,153.9731,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,1981,155.695,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,1982,151.2929,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,1983,143.4349,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,1984,136.129,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,1985,131.8919,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,1987,129.9267,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,1988,134.1265,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,1990,141.3837,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,1991,144.1818,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,1992,148.0736,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,1996,134.5627,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,1998,126.0089,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,1999,100.1559,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,2002,120.2072,,,UNESCO UIS (UIS_EST),2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,2003,122.2995,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,2004,123.5594,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,2005,125.5222,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,2007,122.611,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,2008,122.418,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,2009,122.3087,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,2010,119.2534,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,2011,119.2974,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,2012,111.3144,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,2013,110.59,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,2014,106.902,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,2015,107.8038,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,2016,108.6777,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,2017,110.378,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,2018,112.4822,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,2019,113.9746,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,2020,112.5528,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,2021,108.8665,,,UNESCO UIS,2026-12-30
+GER.1,Taxa bruta de escolarização no primário,Educação,%,,2025,97.6945,,,UNESCO UIS,2026-12-30
+GER.2T3,Taxa bruta de escolarização no secundário,Educação,%,,1971,13.0167,,,UNESCO UIS,2026-12-30
+GER.2T3,Taxa bruta de escolarização no secundário,Educação,%,,1972,14.4431,,,UNESCO UIS,2026-12-30
+GER.2T3,Taxa bruta de escolarização no secundário,Educação,%,,1976,27.2752,,,UNESCO UIS,2026-12-30
+GER.2T3,Taxa bruta de escolarização no secundário,Educação,%,,1977,25.1643,,,UNESCO UIS,2026-12-30
+GER.2T3,Taxa bruta de escolarização no secundário,Educação,%,,1981,21.5585,,,UNESCO UIS,2026-12-30
+GER.2T3,Taxa bruta de escolarização no secundário,Educação,%,,1982,27.5298,,,UNESCO UIS,2026-12-30
+GER.2T3,Taxa bruta de escolarização no secundário,Educação,%,,1983,35.5079,,,UNESCO UIS,2026-12-30
+GER.2T3,Taxa bruta de escolarização no secundário,Educação,%,,1984,37.1005,,,UNESCO UIS,2026-12-30
+GER.2T3,Taxa bruta de escolarização no secundário,Educação,%,,1987,28.8752,,,UNESCO UIS,2026-12-30
+GER.2T3,Taxa bruta de escolarização no secundário,Educação,%,,1988,34.9361,,,UNESCO UIS,2026-12-30
+GER.2T3,Taxa bruta de escolarização no secundário,Educação,%,,2003,36.1394,,,UNESCO UIS,2026-12-30
+GER.2T3,Taxa bruta de escolarização no secundário,Educação,%,,2004,39.6761,,,UNESCO UIS,2026-12-30
+GER.2T3,Taxa bruta de escolarização no secundário,Educação,%,,2005,43.0029,,,UNESCO UIS,2026-12-30
+GER.2T3,Taxa bruta de escolarização no secundário,Educação,%,,2007,46.4745,,,UNESCO UIS,2026-12-30
+GER.2T3,Taxa bruta de escolarização no secundário,Educação,%,,2008,43.615,,,UNESCO UIS,2026-12-30
+GER.2T3,Taxa bruta de escolarização no secundário,Educação,%,,2009,49.2132,,,UNESCO UIS,2026-12-30
+GER.2T3,Taxa bruta de escolarização no secundário,Educação,%,,2010,50.2789,,,UNESCO UIS,2026-12-30
+GER.2T3,Taxa bruta de escolarização no secundário,Educação,%,,2011,48.837,,,UNESCO UIS,2026-12-30
+GER.2T3,Taxa bruta de escolarização no secundário,Educação,%,,2012,56.3387,,,UNESCO UIS,2026-12-30
+GER.2T3,Taxa bruta de escolarização no secundário,Educação,%,,2013,63.3047,,,UNESCO UIS,2026-12-30
+GER.2T3,Taxa bruta de escolarização no secundário,Educação,%,,2014,74.2815,,,UNESCO UIS,2026-12-30
+GER.2T3,Taxa bruta de escolarização no secundário,Educação,%,,2015,82.4009,,,UNESCO UIS,2026-12-30
+GER.2T3,Taxa bruta de escolarização no secundário,Educação,%,,2016,83.8791,,,UNESCO UIS,2026-12-30
+GER.2T3,Taxa bruta de escolarização no secundário,Educação,%,,2017,90.4436,,,UNESCO UIS,2026-12-30
+GER.2T3,Taxa bruta de escolarização no secundário,Educação,%,,2019,78.5237,,,UNESCO UIS,2026-12-30
+GER.2T3,Taxa bruta de escolarização no secundário,Educação,%,,2021,87.7772,,,UNESCO UIS,2026-12-30
+GER.2T3,Taxa bruta de escolarização no secundário,Educação,%,,2025,76.7185,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,1970,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,1971,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,1972,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,1973,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,1974,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,1975,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,1976,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,1977,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,1978,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,1979,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,1980,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,1981,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,1982,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,1983,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,1984,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,1985,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,1986,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,1987,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,1988,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,1989,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,1990,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,1991,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,1992,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,1993,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,1994,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,1995,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,1996,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,1997,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,1998,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,1999,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,2000,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,2001,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,2002,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,2003,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,2004,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,2005,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,2006,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,2007,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,2008,0.0,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,2009,3.9268,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,2010,4.229,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,2011,3.7387,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,2012,7.8357,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,2014,9.244,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,2015,12.8211,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,2016,17.5499,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,2017,17.2286,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,2018,10.0074,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,2019,10.1585,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,2021,16.4948,,,UNESCO UIS,2026-12-30
+GER.5T8,Taxa bruta de escolarização no ensino superior,Educação,%,,2025,7.6299,,,UNESCO UIS,2026-12-30
+LR.AG15T24,Taxa de alfabetização de jovens (15–24 anos),Educação,%,,1981,82.4,,,UNESCO UIS,2026-12-30
+LR.AG15T24,Taxa de alfabetização de jovens (15–24 anos),Educação,%,,1991,93.85,,,UNESCO UIS,2026-12-30
+LR.AG15T24,Taxa de alfabetização de jovens (15–24 anos),Educação,%,,2001,95.42,,,UNESCO UIS,2026-12-30
+LR.AG15T24,Taxa de alfabetização de jovens (15–24 anos),Educação,%,,2012,96.74,,,UNESCO UIS,2026-12-30
+LR.AG15T24,Taxa de alfabetização de jovens (15–24 anos),Educação,%,,2019,95.49,,,UNESCO UIS,2026-12-30
+LR.AG15T99,Taxa de alfabetização de adultos (15+ anos),Educação,%,,1981,57.32,,,UNESCO UIS,2026-12-30
+LR.AG15T99,Taxa de alfabetização de adultos (15+ anos),Educação,%,,1991,73.24,,,UNESCO UIS,2026-12-30
+LR.AG15T99,Taxa de alfabetização de adultos (15+ anos),Educação,%,,2001,84.91,,,UNESCO UIS,2026-12-30
+LR.AG15T99,Taxa de alfabetização de adultos (15+ anos),Educação,%,,2012,90.14,,,UNESCO UIS,2026-12-30
+LR.AG15T99,Taxa de alfabetização de adultos (15+ anos),Educação,%,,2019,87.44,,,UNESCO UIS (UIS_EST),2026-12-30
+PTRHC.1,Alunos por professor no primário,Educação,alunos,,1971,33.2767,,,UNESCO UIS,2026-12-30
+PTRHC.1,Alunos por professor no primário,Educação,alunos,,1972,34.1462,,,UNESCO UIS,2026-12-30
+PTRHC.1,Alunos por professor no primário,Educação,alunos,,1976,33.8626,,,UNESCO UIS,2026-12-30
+PTRHC.1,Alunos por professor no primário,Educação,alunos,,1978,26.8729,,,UNESCO UIS,2026-12-30
+PTRHC.1,Alunos por professor no primário,Educação,alunos,,1980,28.6118,,,UNESCO UIS,2026-12-30
+PTRHC.1,Alunos por professor no primário,Educação,alunos,,1981,27.8503,,,UNESCO UIS,2026-12-30
+PTRHC.1,Alunos por professor no primário,Educação,alunos,,1982,26.5511,,,UNESCO UIS,2026-12-30
+PTRHC.1,Alunos por professor no primário,Educação,alunos,,1983,25.6401,,,UNESCO UIS,2026-12-30
+PTRHC.1,Alunos por professor no primário,Educação,alunos,,1984,29.5056,,,UNESCO UIS,2026-12-30
+PTRHC.1,Alunos por professor no primário,Educação,alunos,,1985,30.9729,,,UNESCO UIS,2026-12-30
+PTRHC.1,Alunos por professor no primário,Educação,alunos,,1987,29.6341,,,UNESCO UIS,2026-12-30
+PTRHC.1,Alunos por professor no primário,Educação,alunos,,1988,29.375,,,UNESCO UIS,2026-12-30
+PTRHC.1,Alunos por professor no primário,Educação,alunos,,1990,35.4598,,,UNESCO UIS,2026-12-30
+PTRHC.1,Alunos por professor no primário,Educação,alunos,,1996,32.9404,,,UNESCO UIS,2026-12-30
+PTRHC.1,Alunos por professor no primário,Educação,alunos,,1999,36.0136,,,UNESCO UIS,2026-12-30
+PTRHC.1,Alunos por professor no primário,Educação,alunos,,2002,32.6674,,,UNESCO UIS (UIS_EST),2026-12-30
+PTRHC.1,Alunos por professor no primário,Educação,alunos,,2004,32.0603,,,UNESCO UIS,2026-12-30
+PTRHC.1,Alunos por professor no primário,Educação,alunos,,2005,30.7758,,,UNESCO UIS,2026-12-30
+PTRHC.1,Alunos por professor no primário,Educação,alunos,,2009,26.1727,,,UNESCO UIS,2026-12-30
+PTRHC.1,Alunos por professor no primário,Educação,alunos,,2010,50.8713,,,UNESCO UIS,2026-12-30
+PTRHC.1,Alunos por professor no primário,Educação,alunos,,2011,29.7971,,,UNESCO UIS,2026-12-30
+PTRHC.1,Alunos por professor no primário,Educação,alunos,,2012,28.65,,,UNESCO UIS,2026-12-30
+PTRHC.1,Alunos por professor no primário,Educação,alunos,,2013,31.3758,,,UNESCO UIS,2026-12-30
+PTRHC.1,Alunos por professor no primário,Educação,alunos,,2014,32.7258,,,UNESCO UIS,2026-12-30
+PTRHC.1,Alunos por professor no primário,Educação,alunos,,2015,38.7764,,,UNESCO UIS,2026-12-30
+PTRHC.1,Alunos por professor no primário,Educação,alunos,,2016,32.1502,,,UNESCO UIS,2026-12-30
+PTRHC.1,Alunos por professor no primário,Educação,alunos,,2017,31.1584,,,UNESCO UIS,2026-12-30
+PTRHC.1,Alunos por professor no primário,Educação,alunos,,2018,29.6797,,,UNESCO UIS,2026-12-30
+PTRHC.1,Alunos por professor no primário,Educação,alunos,,2019,31.5037,,,UNESCO UIS,2026-12-30
+PTRHC.1,Alunos por professor no primário,Educação,alunos,,2020,29.9992,,,UNESCO UIS,2026-12-30
+PTRHC.1,Alunos por professor no primário,Educação,alunos,,2025,23.8118,,,UNESCO UIS,2026-12-30
+PTRHC.2T3,Alunos por professor no secundário,Educação,alunos,,1971,15.5981,,,UNESCO UIS,2026-12-30
+PTRHC.2T3,Alunos por professor no secundário,Educação,alunos,,1984,19.7164,,,UNESCO UIS,2026-12-30
+PTRHC.2T3,Alunos por professor no secundário,Educação,alunos,,2004,21.7047,,,UNESCO UIS (UIS_EST),2026-12-30
+PTRHC.2T3,Alunos por professor no secundário,Educação,alunos,,2005,21.6917,,,UNESCO UIS (UIS_EST),2026-12-30
+PTRHC.2T3,Alunos por professor no secundário,Educação,alunos,,2011,19.7737,,,UNESCO UIS,2026-12-30
+PTRHC.2T3,Alunos por professor no secundário,Educação,alunos,,2014,24.4464,,,UNESCO UIS,2026-12-30
+PTRHC.2T3,Alunos por professor no secundário,Educação,alunos,,2015,20.7533,,,UNESCO UIS,2026-12-30
+PTRHC.2T3,Alunos por professor no secundário,Educação,alunos,,2016,24.8205,,,UNESCO UIS,2026-12-30
+ROFST.1.CP,"Crianças fora da escola, idade do primário",Educação,%,,1983,6.1732,,,UNESCO UIS,2026-12-30
+ROFST.1.CP,"Crianças fora da escola, idade do primário",Educação,%,,1984,4.2363,,,UNESCO UIS,2026-12-30
+ROFST.1.CP,"Crianças fora da escola, idade do primário",Educação,%,,1987,3.3608,,,UNESCO UIS,2026-12-30
+ROFST.1.CP,"Crianças fora da escola, idade do primário",Educação,%,,1988,0.9027,,,UNESCO UIS,2026-12-30
+ROFST.1.CP,"Crianças fora da escola, idade do primário",Educação,%,,1990,3.7824,,,UNESCO UIS,2026-12-30
+ROFST.1.CP,"Crianças fora da escola, idade do primário",Educação,%,,1999,20.0531,,,UNESCO UIS,2026-12-30
+ROFST.1.CP,"Crianças fora da escola, idade do primário",Educação,%,,2002,4.8701,,,UNESCO UIS (UIS_EST),2026-12-30
+ROFST.1.CP,"Crianças fora da escola, idade do primário",Educação,%,,2003,4.134,,,UNESCO UIS,2026-12-30
+ROFST.1.CP,"Crianças fora da escola, idade do primário",Educação,%,,2004,2.7173,,,UNESCO UIS,2026-12-30
+ROFST.1.CP,"Crianças fora da escola, idade do primário",Educação,%,,2005,1.9651,,,UNESCO UIS,2026-12-30
+ROFST.1.CP,"Crianças fora da escola, idade do primário",Educação,%,,2007,7.8885,,,UNESCO UIS,2026-12-30
+ROFST.1.CP,"Crianças fora da escola, idade do primário",Educação,%,,2008,7.5177,,,UNESCO UIS,2026-12-30
+ROFST.1.CP,"Crianças fora da escola, idade do primário",Educação,%,,2009,7.0731,,,UNESCO UIS,2026-12-30
+ROFST.1.CP,"Crianças fora da escola, idade do primário",Educação,%,,2010,7.2183,,,UNESCO UIS,2026-12-30
+ROFST.1.CP,"Crianças fora da escola, idade do primário",Educação,%,,2011,6.085,,,UNESCO UIS,2026-12-30
+ROFST.1.CP,"Crianças fora da escola, idade do primário",Educação,%,,2012,7.1433,,,UNESCO UIS,2026-12-30
+ROFST.1.CP,"Crianças fora da escola, idade do primário",Educação,%,,2013,8.5873,,,UNESCO UIS,2026-12-30
+ROFST.1.CP,"Crianças fora da escola, idade do primário",Educação,%,,2014,8.6159,,,UNESCO UIS,2026-12-30
+ROFST.1.CP,"Crianças fora da escola, idade do primário",Educação,%,,2015,9.162,,,UNESCO UIS,2026-12-30
+ROFST.1.CP,"Crianças fora da escola, idade do primário",Educação,%,,2017,2.8773,,,UNESCO UIS,2026-12-30
+ROFST.1.CP,"Crianças fora da escola, idade do primário",Educação,%,,2018,4.0784,,,UNESCO UIS,2026-12-30
+ROFST.1.CP,"Crianças fora da escola, idade do primário",Educação,%,,2019,1.5224,,,UNESCO UIS,2026-12-30
+ROFST.1.CP,"Crianças fora da escola, idade do primário",Educação,%,,2020,2.6878,,,UNESCO UIS,2026-12-30
+ROFST.1.CP,"Crianças fora da escola, idade do primário",Educação,%,,2021,3.2108,,,UNESCO UIS,2026-12-30
+ROFST.1.CP,"Crianças fora da escola, idade do primário",Educação,%,,2025,14.4151,,,UNESCO UIS,2026-12-30
+ROFST.2.CP,"Adolescentes fora da escola, idade do 1.º ciclo do secundário",Educação,%,,2003,34.1518,,,UNESCO UIS,2026-12-30
+ROFST.2.CP,"Adolescentes fora da escola, idade do 1.º ciclo do secundário",Educação,%,,2004,26.2248,,,UNESCO UIS,2026-12-30
+ROFST.2.CP,"Adolescentes fora da escola, idade do 1.º ciclo do secundário",Educação,%,,2005,15.1983,,,UNESCO UIS,2026-12-30
+ROFST.2.CP,"Adolescentes fora da escola, idade do 1.º ciclo do secundário",Educação,%,,2007,15.2916,,,UNESCO UIS,2026-12-30
+ROFST.2.CP,"Adolescentes fora da escola, idade do 1.º ciclo do secundário",Educação,%,,2008,14.2184,,,UNESCO UIS,2026-12-30
+ROFST.2.CP,"Adolescentes fora da escola, idade do 1.º ciclo do secundário",Educação,%,,2009,16.1731,,,UNESCO UIS,2026-12-30
+ROFST.2.CP,"Adolescentes fora da escola, idade do 1.º ciclo do secundário",Educação,%,,2010,15.8814,,,UNESCO UIS,2026-12-30
+ROFST.2.CP,"Adolescentes fora da escola, idade do 1.º ciclo do secundário",Educação,%,,2011,6.6926,,,UNESCO UIS,2026-12-30
+ROFST.2.CP,"Adolescentes fora da escola, idade do 1.º ciclo do secundário",Educação,%,,2012,14.8225,,,UNESCO UIS,2026-12-30
+ROFST.2.CP,"Adolescentes fora da escola, idade do 1.º ciclo do secundário",Educação,%,,2013,11.2791,,,UNESCO UIS,2026-12-30
+ROFST.2.CP,"Adolescentes fora da escola, idade do 1.º ciclo do secundário",Educação,%,,2014,12.3727,,,UNESCO UIS,2026-12-30
+ROFST.2.CP,"Adolescentes fora da escola, idade do 1.º ciclo do secundário",Educação,%,,2015,8.6975,,,UNESCO UIS,2026-12-30
+ROFST.2.CP,"Adolescentes fora da escola, idade do 1.º ciclo do secundário",Educação,%,,2018,9.8802,,,UNESCO UIS,2026-12-30
+ROFST.2.CP,"Adolescentes fora da escola, idade do 1.º ciclo do secundário",Educação,%,,2020,11.559,,,UNESCO UIS,2026-12-30
+ROFST.2.CP,"Adolescentes fora da escola, idade do 1.º ciclo do secundário",Educação,%,,2021,6.1482,,,UNESCO UIS,2026-12-30
+TRTP.1,Professores do primário com formação mínima exigida,Educação,%,,2009,48.1022,,,UNESCO UIS,2026-12-30
+TRTP.1,Professores do primário com formação mínima exigida,Educação,%,,2010,49.4012,,,UNESCO UIS,2026-12-30
+TRTP.1,Professores do primário com formação mínima exigida,Educação,%,,2012,32.7555,,,UNESCO UIS,2026-12-30
+TRTP.1,Professores do primário com formação mínima exigida,Educação,%,,2013,31.2,,,UNESCO UIS,2026-12-30
+TRTP.1,Professores do primário com formação mínima exigida,Educação,%,,2014,33.0171,,,UNESCO UIS,2026-12-30
+TRTP.1,Professores do primário com formação mínima exigida,Educação,%,,2015,34.3512,,,UNESCO UIS,2026-12-30
+TRTP.1,Professores do primário com formação mínima exigida,Educação,%,,2016,31.0954,,,UNESCO UIS,2026-12-30
+TRTP.1,Professores do primário com formação mínima exigida,Educação,%,,2017,27.4099,,,UNESCO UIS,2026-12-30
+TRTP.1,Professores do primário com formação mínima exigida,Educação,%,,2025,64.2215,,,UNESCO UIS,2026-12-30
+XGDP.FSGOV,Despesa pública em educação,Educação,% do PIB,,2002,2.7206,,,UNESCO UIS,2026-12-30
+XGDP.FSGOV,Despesa pública em educação,Educação,% do PIB,,2003,3.2469,,,UNESCO UIS,2026-12-30
+XGDP.FSGOV,Despesa pública em educação,Educação,% do PIB,,2004,3.2347,,,UNESCO UIS,2026-12-30
+XGDP.FSGOV,Despesa pública em educação,Educação,% do PIB,,2005,4.8565,,,UNESCO UIS,2026-12-30
+XGDP.FSGOV,Despesa pública em educação,Educação,% do PIB,,2006,4.2712,,,UNESCO UIS,2026-12-30
+XGDP.FSGOV,Despesa pública em educação,Educação,% do PIB,,2007,6.2868,,,UNESCO UIS,2026-12-30
+XGDP.FSGOV,Despesa pública em educação,Educação,% do PIB,,2008,5.5545,,,UNESCO UIS,2026-12-30
+XGDP.FSGOV,Despesa pública em educação,Educação,% do PIB,,2009,9.9943,,,UNESCO UIS,2026-12-30
+XGDP.FSGOV,Despesa pública em educação,Educação,% do PIB,,2010,9.9883,,,UNESCO UIS,2026-12-30
+XGDP.FSGOV,Despesa pública em educação,Educação,% do PIB,,2011,8.7941,,,UNESCO UIS,2026-12-30
+XGDP.FSGOV,Despesa pública em educação,Educação,% do PIB,,2012,6.9285,,,UNESCO UIS,2026-12-30
+XGDP.FSGOV,Despesa pública em educação,Educação,% do PIB,,2013,6.6851,,,UNESCO UIS,2026-12-30
+XGDP.FSGOV,Despesa pública em educação,Educação,% do PIB,,2014,4.4322,,,UNESCO UIS,2026-12-30
+XGDP.FSGOV,Despesa pública em educação,Educação,% do PIB,,2015,4.6979,,,UNESCO UIS,2026-12-30
+XGDP.FSGOV,Despesa pública em educação,Educação,% do PIB,,2016,6.1152,,,UNESCO UIS,2026-12-30
+XGDP.FSGOV,Despesa pública em educação,Educação,% do PIB,,2017,5.8749,,,UNESCO UIS (UIS_EST),2026-12-30
+XGDP.FSGOV,Despesa pública em educação,Educação,% do PIB,,2018,5.6245,,,UNESCO UIS (UIS_EST),2026-12-30
+XGDP.FSGOV,Despesa pública em educação,Educação,% do PIB,,2019,6.1057,,,UNESCO UIS,2026-12-30
+XGDP.FSGOV,Despesa pública em educação,Educação,% do PIB,,2020,5.0293,,,UNESCO UIS,2026-12-30
+XGDP.FSGOV,Despesa pública em educação,Educação,% do PIB,,2021,5.5399,,,UNESCO UIS,2026-12-30
+XGDP.FSGOV,Despesa pública em educação,Educação,% do PIB,,2022,5.212,,,UNESCO UIS,2026-12-30
+XGDP.FSGOV,Despesa pública em educação,Educação,% do PIB,,2023,4.3936,,,UNESCO UIS,2026-12-30
+XGDP.FSGOV,Despesa pública em educação,Educação,% do PIB,,2024,4.1928,,,UNESCO UIS,2026-12-30
+XGOVEXP.IMF,Despesa pública em educação,Educação,% da despesa pública total,,2002,6.5604,,,UNESCO UIS,2026-12-30
+XGOVEXP.IMF,Despesa pública em educação,Educação,% da despesa pública total,,2003,6.692,,,UNESCO UIS,2026-12-30
+XGOVEXP.IMF,Despesa pública em educação,Educação,% da despesa pública total,,2004,5.8536,,,UNESCO UIS,2026-12-30
+XGOVEXP.IMF,Despesa pública em educação,Educação,% da despesa pública total,,2005,12.1255,,,UNESCO UIS,2026-12-30
+XGOVEXP.IMF,Despesa pública em educação,Educação,% da despesa pública total,,2006,14.0842,,,UNESCO UIS,2026-12-30
+XGOVEXP.IMF,Despesa pública em educação,Educação,% da despesa pública total,,2007,16.6574,,,UNESCO UIS,2026-12-30
+XGOVEXP.IMF,Despesa pública em educação,Educação,% da despesa pública total,,2008,18.2486,,,UNESCO UIS,2026-12-30
+XGOVEXP.IMF,Despesa pública em educação,Educação,% da despesa pública total,,2009,20.5608,,,UNESCO UIS,2026-12-30
+XGOVEXP.IMF,Despesa pública em educação,Educação,% da despesa pública total,,2010,19.3274,,,UNESCO UIS,2026-12-30
+XGOVEXP.IMF,Despesa pública em educação,Educação,% da despesa pública total,,2011,11.3804,,,UNESCO UIS,2026-12-30
+XGOVEXP.IMF,Despesa pública em educação,Educação,% da despesa pública total,,2012,13.7216,,,UNESCO UIS,2026-12-30
+XGOVEXP.IMF,Despesa pública em educação,Educação,% da despesa pública total,,2013,18.8297,,,UNESCO UIS,2026-12-30
+XGOVEXP.IMF,Despesa pública em educação,Educação,% da despesa pública total,,2014,12.3247,,,UNESCO UIS,2026-12-30
+XGOVEXP.IMF,Despesa pública em educação,Educação,% da despesa pública total,,2015,11.2973,,,UNESCO UIS,2026-12-30
+XGOVEXP.IMF,Despesa pública em educação,Educação,% da despesa pública total,,2016,15.9667,,,UNESCO UIS,2026-12-30
+XGOVEXP.IMF,Despesa pública em educação,Educação,% da despesa pública total,,2017,18.4,,,UNESCO UIS (UIS_EST),2026-12-30
+XGOVEXP.IMF,Despesa pública em educação,Educação,% da despesa pública total,,2018,20.1165,,,UNESCO UIS (UIS_EST),2026-12-30
+XGOVEXP.IMF,Despesa pública em educação,Educação,% da despesa pública total,,2019,17.5924,,,UNESCO UIS,2026-12-30
+XGOVEXP.IMF,Despesa pública em educação,Educação,% da despesa pública total,,2020,16.1259,,,UNESCO UIS,2026-12-30
+XGOVEXP.IMF,Despesa pública em educação,Educação,% da despesa pública total,,2021,16.5842,,,UNESCO UIS,2026-12-30
+XGOVEXP.IMF,Despesa pública em educação,Educação,% da despesa pública total,,2022,17.0863,,,UNESCO UIS,2026-12-30
+XGOVEXP.IMF,Despesa pública em educação,Educação,% da despesa pública total,,2023,18.345,,,UNESCO UIS,2026-12-30
+XGOVEXP.IMF,Despesa pública em educação,Educação,% da despesa pública total,,2024,18.0867,,,UNESCO UIS,2026-12-30

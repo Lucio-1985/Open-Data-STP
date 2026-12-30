@@ -1,0 +1,18 @@
+indicador_codigo,indicador_nome,tema,unidade,primeiro_ano,ultimo_ano,anos_com_dados,desagregacoes,ultimo_valor,ultimo_valor_refere,observacao
+WHOSIS_000001,Esperança de vida à nascença,Saúde,anos,2000,2023,24,3,72.9,Ambos os sexos,
+WHOSIS_000002,Esperança de vida saudável à nascença,Saúde,anos,2000,2023,24,3,63.3,Ambos os sexos,
+MDG_0000000001,Mortalidade infantil,Saúde,por 1 000 nados-vivos,1965,2024,60,3,9.165638273,Ambos os sexos · AGEGROUP_MONTHS0-11,
+MDG_0000000007,Mortalidade de menores de 5 anos,Saúde,por 1 000 nados-vivos,1965,2024,60,8,13.554487685,Ambos os sexos · AGEGROUP_YEARSUNDER5 · WEALTHQUINTILE_TOTL,
+MDG_0000000026,Mortalidade materna,Saúde,por 100 000 nados-vivos,1985,2023,39,1,75.3639749,total,
+WHS4_100,Cobertura vacinal DTP3 (1 ano),Saúde,%,2000,2025,26,1,87.0,total,
+WHS8_110,"Cobertura vacinal contra o sarampo, 1.ª dose (1 ano)",Saúde,%,2000,2025,26,1,87.0,total,
+MALARIA_CONF_CASES,Casos de paludismo confirmados,Saúde,casos,2000,2025,26,1,4669.0,total,
+MALARIA_INDIG,Casos de paludismo autóctones,Saúde,casos,2000,2025,26,1,4656.0,total,
+MALARIA_EST_INCIDENCE,Incidência estimada do paludismo,Saúde,por 1 000 pessoas em risco,2000,2025,26,1,19.37949004,total,
+MALARIA_ITN_USE,População que dormiu sob mosquiteiro tratado,Saúde,%,,,0,0,,,sem valores para STP
+MDG_0000000020,Incidência da tuberculose,Saúde,por 100 000 habitantes,2000,2025,26,1,101.0,total,
+NCD_BMI_30C,"Obesidade em adultos (IMC ≥ 30), padronizada por idade",Saúde,%,1980,2024,45,3,16.32399,Ambos os sexos · AGEGROUP_YEARS18-PLUS,
+UHC_INDEX_REPORTED,Índice de cobertura universal de saúde,Saúde,índice 0–100,2000,2023,24,1,60.0,total,
+HWF_0001,Médicos,Saúde,número,2004,2022,4,1,4.64,total,
+GHED_CHEGDP_SHA2011,Despesa corrente em saúde,Saúde,% do PIB,2000,2024,25,1,4.30211831,total,
+GHED_OOPSCHE_SHA2011,Pagamentos diretos das famílias,Saúde,% da despesa corrente em saúde,2000,2024,25,1,21.24457161,total,

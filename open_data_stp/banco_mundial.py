@@ -243,8 +243,8 @@ def atualizar(raiz: Path = Path("."), sessao=None):
         json.dump(brutos, f, ensure_ascii=False)
 
     resumo = resumo_indicadores(longo, falhas)
-    longo.to_csv(pl / "wdi_stp.csv", index=False, encoding="utf-8")
-    resumo.to_csv(pl / "indicadores.csv", index=False, encoding="utf-8")
+    longo.to_csv(pl / "wdi_stp.csv", index=False, encoding="utf-8", lineterminator="\n")
+    resumo.to_csv(pl / "indicadores.csv", index=False, encoding="utf-8", lineterminator="\n")
     gravar_excel(longo, resumo, raiz / "dados" / "excel" / "banco_mundial_wdi.xlsx", hoje)
     return longo, resumo, falhas
 

@@ -231,8 +231,8 @@ def atualizar(raiz: Path = Path("."), sessao=None):
     with open(pb / f"fmi_stp_{hoje}.json", "w", encoding="utf-8") as f:
         json.dump(brutos, f, ensure_ascii=False)
     resumo = resumo_indicadores(longo, brutos, falhas)
-    longo.to_csv(pl / "fmi_stp.csv", index=False, encoding="utf-8")
-    resumo.to_csv(pl / "indicadores.csv", index=False, encoding="utf-8")
+    longo.to_csv(pl / "fmi_stp.csv", index=False, encoding="utf-8", lineterminator="\n")
+    resumo.to_csv(pl / "indicadores.csv", index=False, encoding="utf-8", lineterminator="\n")
     gravar_excel(longo, resumo, raiz / "dados" / "excel" / "fmi.xlsx", hoje)
     return longo, resumo, falhas
 
