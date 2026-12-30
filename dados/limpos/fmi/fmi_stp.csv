@@ -1,0 +1,713 @@
+indicador_codigo,indicador_nome,tema,unidade,ano,valor,tipo,fonte_fmi,data_extracao
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,1980,-1.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,1981,-10.3,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,1982,3.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,1983,-3.9,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,1984,-6.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,1985,9.3,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,1986,-5.8,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,1987,-2.9,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,1988,2.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,1989,3.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,1990,-2.2,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,1991,1.2,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,1992,0.7,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,1993,1.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,1994,2.2,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,1995,2.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,1996,1.5,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,1997,1.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,1998,2.5,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,1999,2.5,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,2000,0.4,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,2001,2.4,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,2002,2.4,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,2003,6.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,2004,3.8,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,2005,7.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,2006,9.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,2007,3.3,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,2008,8.2,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,2009,3.3,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,2010,1.4,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,2011,2.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,2012,2.9,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,2013,5.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,2014,4.9,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,2015,1.5,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,2016,5.2,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,2017,4.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,2018,4.4,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,2019,2.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,2020,2.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,2021,1.9,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,2022,0.2,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,2023,0.4,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,2024,1.5,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,2025,1.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,2026,0.4,projeção,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,2027,1.9,projeção,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,2028,2.6,projeção,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,2029,2.8,projeção,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,2030,2.8,projeção,World Economic Outlook (October 2026),2026-12-30
+NGDP_RPCH,Crescimento real do PIB,Economia e contas nacionais,%,2031,2.8,projeção,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,1980,0.069,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,1981,0.084,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,1982,0.081,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,1983,0.076,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,1984,0.079,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,1985,0.083,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,1986,0.117,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,1987,0.117,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,1988,0.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,1989,0.099,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,1990,0.12,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,1991,0.108,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,1992,0.096,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,1993,0.127,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,1994,0.132,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,1995,0.104,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,1996,0.136,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,1997,0.093,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,1998,0.073,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,1999,0.078,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,2000,0.077,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,2001,0.072,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,2002,0.08,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,2003,0.096,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,2004,0.104,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,2005,0.125,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,2006,0.133,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,2007,0.145,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,2008,0.188,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,2009,0.201,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,2010,0.191,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,2011,0.228,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,2012,0.231,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,2013,0.269,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,2014,0.295,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,2015,0.262,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,2016,0.294,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,2017,0.325,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,2018,0.387,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,2019,0.416,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,2020,0.476,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,2021,0.529,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,2022,0.546,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,2023,0.696,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,2024,0.831,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,2025,0.981,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,2026,1.123,projeção,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,2027,1.248,projeção,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,2028,1.366,projeção,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,2029,1.483,projeção,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,2030,1.609,projeção,World Economic Outlook (October 2026),2026-12-30
+NGDPD,PIB a preços correntes,Economia e contas nacionais,mil milhões de USD,2031,1.745,projeção,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,1980,750.984,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,1981,901.336,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,1982,848.202,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,1983,774.936,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,1984,787.072,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,1985,810.903,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,1986,1106.398,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,1987,1076.237,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,1988,893.508,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,1989,863.94,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,1990,1016.776,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,1991,891.416,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,1992,763.368,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,1993,1000.093,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,1994,1025.178,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,1995,794.437,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,1996,1016.625,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,1997,678.626,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,1998,524.02,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,1999,550.378,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,2000,532.969,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,2001,489.364,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,2002,532.701,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,2003,621.166,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,2004,662.541,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,2005,774.232,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,2006,804.917,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,2007,852.193,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,2008,1081.868,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,2009,1128.277,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,2010,1049.472,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,2011,1228.799,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,2012,1219.874,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,2013,1393.305,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,2014,1499.963,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,2015,1307.112,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,2016,1443.396,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,2017,1571.473,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,2018,1840.572,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,2019,1949.978,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,2020,2187.545,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,2021,2381.406,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,2022,2412.104,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,2023,3013.902,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,2024,3529.081,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,2025,4083.64,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,2026,4582.34,projeção,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,2027,4996.539,projeção,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,2028,5365.253,projeção,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,2029,5710.823,projeção,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,2030,6080.185,projeção,World Economic Outlook (October 2026),2026-12-30
+NGDPDPC,PIB por habitante,Economia e contas nacionais,USD,2031,6474.806,projeção,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,1980,1501.353,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,1981,1444.682,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,1982,1547.314,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,1983,1509.822,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,1984,1433.758,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,1985,1574.618,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,1986,1472.871,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,1987,1424.907,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,1988,1463.077,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,1989,1523.238,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,1990,1503.201,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,1991,1528.838,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,1992,1529.378,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,1993,1564.428,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,1994,1602.622,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,1995,1638.079,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,1996,1661.89,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,1997,1676.216,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,1998,1706.027,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,1999,1741.744,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,2000,1757.686,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,2001,1810.768,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,2002,1838.082,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,2003,1947.029,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,2004,2024.783,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,2005,2181.977,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,2006,2395.055,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,2007,2479.19,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,2008,2669.418,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,2009,2711.234,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,2010,2723.471,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,2011,2776.481,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,2012,2853.17,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,2013,2991.724,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,2014,3134.43,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,2015,3155.711,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,2016,3294.727,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,2017,3436.302,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,2018,3941.033,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,2019,4655.485,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,2020,5144.547,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,2021,5732.695,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,2022,6034.342,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,2023,6159.599,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,2024,6283.829,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,2025,6387.637,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,2026,6500.763,projeção,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,2027,6701.582,projeção,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,2028,6883.804,projeção,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,2029,7070.388,projeção,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,2030,7261.218,projeção,World Economic Outlook (October 2026),2026-12-30
+PPPPC,PIB por habitante em paridade de poder de compra,Economia e contas nacionais,USD PPC,2031,7448.919,projeção,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,1980,0.2,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,1981,11.5,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,1982,0.4,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,1983,7.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,1984,3.2,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,1985,0.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,1986,13.9,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,1987,25.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,1988,44.3,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,1989,42.9,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,1990,42.2,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,1991,46.5,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,1992,33.7,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,1993,25.5,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,1994,51.2,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,1995,36.8,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,1996,42.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,1997,69.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,1998,42.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,1999,11.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,2000,11.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,2001,9.2,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,2002,10.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,2003,9.8,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,2004,13.3,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,2005,17.2,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,2006,23.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,2007,18.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,2008,32.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,2009,17.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,2010,13.3,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,2011,14.3,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,2012,10.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,2013,8.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,2014,7.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,2015,6.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,2016,5.4,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,2017,5.7,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,2018,7.9,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,2019,7.7,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,2020,9.8,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,2021,8.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,2022,18.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,2023,21.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,2024,14.4,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,2025,0.9,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,2026,11.0,projeção,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,2027,9.6,projeção,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,2028,7.1,projeção,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,2029,5.9,projeção,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,2030,5.0,projeção,World Economic Outlook (October 2026),2026-12-30
+PCPIPCH,Inflação média (preços no consumidor),Preços,%,2031,5.0,projeção,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,1981,11.5,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,1982,0.4,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,1983,7.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,1984,3.2,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,1985,0.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,1986,13.9,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,1987,25.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,1988,41.2,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,1989,44.8,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,1990,40.4,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,1991,52.7,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,1992,27.3,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,1993,32.7,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,1994,75.4,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,1995,36.9,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,1996,51.7,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,1997,80.5,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,1998,20.8,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,1999,9.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,2000,9.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,2001,9.4,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,2002,9.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,2003,10.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,2004,15.2,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,2005,17.2,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,2006,24.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,2007,27.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,2008,24.8,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,2009,16.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,2010,12.9,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,2011,11.9,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,2012,10.4,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,2013,7.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,2014,6.4,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,2015,4.2,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,2016,5.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,2017,7.7,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,2018,9.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,2019,7.7,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,2020,9.4,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,2021,9.5,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,2022,25.3,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,2023,17.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,2024,11.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,2025,10.3,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,2026,11.7,projeção,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,2027,7.4,projeção,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,2028,6.8,projeção,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,2029,5.0,projeção,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,2030,5.0,projeção,World Economic Outlook (October 2026),2026-12-30
+PCPIEPCH,Inflação em fim de período (dezembro),Preços,%,2031,5.0,projeção,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,1980,-0.014,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,1981,-0.02,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,1982,-0.028,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,1983,-0.012,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,1984,-0.017,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,1985,-0.019,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,1986,-0.015,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,1987,-0.012,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,1988,-0.019,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,1989,-0.028,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,1990,-0.03,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,1991,-0.034,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,1992,-0.027,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,1993,-0.03,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,1994,-0.025,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,1995,-0.027,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,1996,-0.024,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,1997,-0.014,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,1998,-0.012,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,1999,-0.012,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,2000,-0.016,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,2001,-0.016,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,2002,-0.016,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,2003,-0.014,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,2004,-0.023,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,2005,-0.026,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,2006,-0.045,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,2007,0.123,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,2008,-0.033,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,2009,-0.049,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,2010,-0.045,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,2011,-0.065,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,2012,-0.055,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,2013,-0.044,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,2014,-0.074,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,2015,-0.035,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,2016,-0.019,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,2017,-0.045,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,2018,-0.05,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,2019,-0.053,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,2020,-0.051,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,2021,-0.069,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,2022,-0.084,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,2023,-0.06,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,2024,0.02,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,2025,-0.042,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,2026,-0.068,projeção,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,2027,-0.06,projeção,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,2028,-0.057,projeção,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,2029,-0.067,projeção,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,2030,-0.08,projeção,World Economic Outlook (October 2026),2026-12-30
+BCA,Saldo da balança corrente,Comércio externo,mil milhões de USD,2031,-0.086,projeção,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,1980,-19.8,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,1981,-23.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,1982,-34.2,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,1983,-16.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,1984,-22.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,1985,-23.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,1986,-12.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,1987,-10.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,1988,-18.7,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,1989,-28.3,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,1990,-24.9,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,1991,-31.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,1992,-28.4,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,1993,-23.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,1994,-18.8,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,1995,-26.2,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,1996,-17.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,1997,-14.7,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,1998,-17.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,1999,-15.7,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,2000,-21.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,2001,-22.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,2002,-20.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,2003,-14.8,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,2004,-22.2,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,2005,-20.9,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,2006,-33.9,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,2007,84.8,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,2008,-17.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,2009,-24.2,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,2010,-23.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,2011,-28.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,2012,-23.9,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,2013,-16.4,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,2014,-25.2,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,2015,-13.5,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,2016,-6.4,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,2017,-13.8,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,2018,-12.9,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,2019,-12.7,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,2020,-10.8,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,2021,-13.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,2022,-15.5,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,2023,-8.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,2024,2.4,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,2025,-4.3,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,2026,-6.1,projeção,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,2027,-4.8,projeção,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,2028,-4.2,projeção,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,2029,-4.5,projeção,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,2030,-5.0,projeção,World Economic Outlook (October 2026),2026-12-30
+BCA_NGDPD,Saldo da balança corrente,Comércio externo,% do PIB,2031,-4.9,projeção,World Economic Outlook (October 2026),2026-12-30
+GGXCNL_NGDP,Saldo orçamental das administrações públicas,Finanças públicas,% do PIB,2000,51.5,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXCNL_NGDP,Saldo orçamental das administrações públicas,Finanças públicas,% do PIB,2001,-13.5,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXCNL_NGDP,Saldo orçamental das administrações públicas,Finanças públicas,% do PIB,2002,-10.4,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXCNL_NGDP,Saldo orçamental das administrações públicas,Finanças públicas,% do PIB,2003,-15.9,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXCNL_NGDP,Saldo orçamental das administrações públicas,Finanças públicas,% do PIB,2004,-25.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXCNL_NGDP,Saldo orçamental das administrações públicas,Finanças públicas,% do PIB,2005,26.8,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXCNL_NGDP,Saldo orçamental das administrações públicas,Finanças públicas,% do PIB,2006,18.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXCNL_NGDP,Saldo orçamental das administrações públicas,Finanças públicas,% do PIB,2007,125.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXCNL_NGDP,Saldo orçamental das administrações públicas,Finanças públicas,% do PIB,2008,13.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXCNL_NGDP,Saldo orçamental das administrações públicas,Finanças públicas,% do PIB,2009,-18.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXCNL_NGDP,Saldo orçamental das administrações públicas,Finanças públicas,% do PIB,2010,-12.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXCNL_NGDP,Saldo orçamental das administrações públicas,Finanças públicas,% do PIB,2011,-13.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXCNL_NGDP,Saldo orçamental das administrações públicas,Finanças públicas,% do PIB,2012,-12.3,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXCNL_NGDP,Saldo orçamental das administrações públicas,Finanças públicas,% do PIB,2013,2.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXCNL_NGDP,Saldo orçamental das administrações públicas,Finanças públicas,% do PIB,2014,-6.3,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXCNL_NGDP,Saldo orçamental das administrações públicas,Finanças públicas,% do PIB,2015,-7.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXCNL_NGDP,Saldo orçamental das administrações públicas,Finanças públicas,% do PIB,2016,-5.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXCNL_NGDP,Saldo orçamental das administrações públicas,Finanças públicas,% do PIB,2017,-3.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXCNL_NGDP,Saldo orçamental das administrações públicas,Finanças públicas,% do PIB,2018,-2.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXCNL_NGDP,Saldo orçamental das administrações públicas,Finanças públicas,% do PIB,2019,-0.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXCNL_NGDP,Saldo orçamental das administrações públicas,Finanças públicas,% do PIB,2020,2.9,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXCNL_NGDP,Saldo orçamental das administrações públicas,Finanças públicas,% do PIB,2021,-1.5,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXCNL_NGDP,Saldo orçamental das administrações públicas,Finanças públicas,% do PIB,2022,-2.2,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXCNL_NGDP,Saldo orçamental das administrações públicas,Finanças públicas,% do PIB,2023,-2.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXCNL_NGDP,Saldo orçamental das administrações públicas,Finanças públicas,% do PIB,2024,0.9,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXCNL_NGDP,Saldo orçamental das administrações públicas,Finanças públicas,% do PIB,2025,-3.4,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXCNL_NGDP,Saldo orçamental das administrações públicas,Finanças públicas,% do PIB,2026,-1.4,projeção,World Economic Outlook (October 2026),2026-12-30
+GGXCNL_NGDP,Saldo orçamental das administrações públicas,Finanças públicas,% do PIB,2027,-0.5,projeção,World Economic Outlook (October 2026),2026-12-30
+GGXCNL_NGDP,Saldo orçamental das administrações públicas,Finanças públicas,% do PIB,2028,1.8,projeção,World Economic Outlook (October 2026),2026-12-30
+GGXCNL_NGDP,Saldo orçamental das administrações públicas,Finanças públicas,% do PIB,2029,2.7,projeção,World Economic Outlook (October 2026),2026-12-30
+GGXCNL_NGDP,Saldo orçamental das administrações públicas,Finanças públicas,% do PIB,2030,2.8,projeção,World Economic Outlook (October 2026),2026-12-30
+GGXCNL_NGDP,Saldo orçamental das administrações públicas,Finanças públicas,% do PIB,2031,2.5,projeção,World Economic Outlook (October 2026),2026-12-30
+GGXWDG_NGDP,Dívida pública bruta,Finanças públicas,% do PIB,2001,418.4,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXWDG_NGDP,Dívida pública bruta,Finanças públicas,% do PIB,2002,366.5,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXWDG_NGDP,Dívida pública bruta,Finanças públicas,% do PIB,2003,329.4,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXWDG_NGDP,Dívida pública bruta,Finanças públicas,% do PIB,2004,354.5,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXWDG_NGDP,Dívida pública bruta,Finanças públicas,% do PIB,2005,334.2,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXWDG_NGDP,Dívida pública bruta,Finanças públicas,% do PIB,2006,283.2,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXWDG_NGDP,Dívida pública bruta,Finanças públicas,% do PIB,2007,110.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXWDG_NGDP,Dívida pública bruta,Finanças públicas,% do PIB,2008,60.7,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXWDG_NGDP,Dívida pública bruta,Finanças públicas,% do PIB,2009,70.3,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXWDG_NGDP,Dívida pública bruta,Finanças públicas,% do PIB,2010,83.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXWDG_NGDP,Dívida pública bruta,Finanças públicas,% do PIB,2011,86.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXWDG_NGDP,Dívida pública bruta,Finanças públicas,% do PIB,2012,59.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXWDG_NGDP,Dívida pública bruta,Finanças públicas,% do PIB,2013,76.8,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXWDG_NGDP,Dívida pública bruta,Finanças públicas,% do PIB,2014,92.5,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXWDG_NGDP,Dívida pública bruta,Finanças públicas,% do PIB,2015,101.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXWDG_NGDP,Dívida pública bruta,Finanças públicas,% do PIB,2016,104.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXWDG_NGDP,Dívida pública bruta,Finanças públicas,% do PIB,2017,92.3,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXWDG_NGDP,Dívida pública bruta,Finanças públicas,% do PIB,2018,95.9,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXWDG_NGDP,Dívida pública bruta,Finanças públicas,% do PIB,2019,98.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXWDG_NGDP,Dívida pública bruta,Finanças públicas,% do PIB,2020,91.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXWDG_NGDP,Dívida pública bruta,Finanças públicas,% do PIB,2021,85.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXWDG_NGDP,Dívida pública bruta,Finanças públicas,% do PIB,2022,86.8,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXWDG_NGDP,Dívida pública bruta,Finanças públicas,% do PIB,2023,73.2,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXWDG_NGDP,Dívida pública bruta,Finanças públicas,% do PIB,2024,69.0,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXWDG_NGDP,Dívida pública bruta,Finanças públicas,% do PIB,2025,59.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXWDG_NGDP,Dívida pública bruta,Finanças públicas,% do PIB,2026,55.9,projeção,World Economic Outlook (October 2026),2026-12-30
+GGXWDG_NGDP,Dívida pública bruta,Finanças públicas,% do PIB,2027,54.2,projeção,World Economic Outlook (October 2026),2026-12-30
+GGXWDG_NGDP,Dívida pública bruta,Finanças públicas,% do PIB,2028,52.0,projeção,World Economic Outlook (October 2026),2026-12-30
+GGXWDG_NGDP,Dívida pública bruta,Finanças públicas,% do PIB,2029,49.6,projeção,World Economic Outlook (October 2026),2026-12-30
+GGXWDG_NGDP,Dívida pública bruta,Finanças públicas,% do PIB,2030,46.5,projeção,World Economic Outlook (October 2026),2026-12-30
+GGXWDG_NGDP,Dívida pública bruta,Finanças públicas,% do PIB,2031,43.6,projeção,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,1980,0.091,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,1981,0.093,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,1982,0.095,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,1983,0.098,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,1984,0.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,1985,0.103,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,1986,0.106,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,1987,0.109,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,1988,0.112,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,1989,0.115,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,1990,0.118,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,1991,0.122,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,1992,0.125,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,1993,0.127,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,1994,0.129,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,1995,0.131,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,1996,0.134,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,1997,0.136,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,1998,0.139,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,1999,0.141,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,2000,0.144,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,2001,0.146,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,2002,0.15,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,2003,0.154,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,2004,0.158,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,2005,0.162,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,2006,0.166,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,2007,0.17,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,2008,0.174,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,2009,0.178,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,2010,0.182,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,2011,0.186,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,2012,0.189,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,2013,0.193,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,2014,0.197,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,2015,0.2,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,2016,0.204,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,2017,0.207,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,2018,0.21,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,2019,0.213,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,2020,0.217,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,2021,0.222,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,2022,0.226,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,2023,0.231,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,2024,0.236,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,2025,0.24,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,2026,0.245,projeção,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,2027,0.25,projeção,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,2028,0.255,projeção,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,2029,0.26,projeção,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,2030,0.265,projeção,World Economic Outlook (October 2026),2026-12-30
+LP,População,População e demografia,milhões de pessoas,2031,0.27,projeção,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,1980,13.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,1981,13.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,1982,13.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,1983,13.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,1984,13.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,1985,13.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,1986,13.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,1987,13.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,1988,13.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,1989,15.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,1990,15.9,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,1991,16.8,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,1992,15.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,1993,14.9,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,1994,14.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,1995,14.4,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,1996,14.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,1997,14.4,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,1998,14.4,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,1999,14.4,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,2000,14.4,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,2001,15.7,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,2002,17.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,2003,16.4,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,2004,16.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,2005,16.5,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,2006,16.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,2007,15.9,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,2008,15.7,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,2009,15.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,2010,14.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,2011,14.1,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,2012,13.6,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,2013,13.5,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,2014,13.5,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,2015,13.4,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,2016,13.4,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+LUR,Taxa de desemprego,Emprego,%,2017,13.5,observado/estimado,World Economic Outlook (October 2026),2026-12-30
+GGXCNL_GDP,"Saldo orçamental global, incluindo donativos",Finanças públicas,% do PIB,2004,-25.115161892613,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNL_GDP,"Saldo orçamental global, incluindo donativos",Finanças públicas,% do PIB,2005,26.812099636813,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNL_GDP,"Saldo orçamental global, incluindo donativos",Finanças públicas,% do PIB,2006,17.991995676408,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNL_GDP,"Saldo orçamental global, incluindo donativos",Finanças públicas,% do PIB,2007,125.13528338509,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNL_GDP,"Saldo orçamental global, incluindo donativos",Finanças públicas,% do PIB,2008,13.648088997598,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNL_GDP,"Saldo orçamental global, incluindo donativos",Finanças públicas,% do PIB,2009,-18.024156741187,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNL_GDP,"Saldo orçamental global, incluindo donativos",Finanças públicas,% do PIB,2010,-12.119451439644,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNL_GDP,"Saldo orçamental global, incluindo donativos",Finanças públicas,% do PIB,2011,-13.024580485514,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNL_GDP,"Saldo orçamental global, incluindo donativos",Finanças públicas,% do PIB,2012,-12.256898625668,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNL_GDP,"Saldo orçamental global, incluindo donativos",Finanças públicas,% do PIB,2013,2.1341293893625,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNL_GDP,"Saldo orçamental global, incluindo donativos",Finanças públicas,% do PIB,2014,-6.2742283118701,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNL_GDP,"Saldo orçamental global, incluindo donativos",Finanças públicas,% do PIB,2015,-7.6002213032546,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNL_GDP,"Saldo orçamental global, incluindo donativos",Finanças públicas,% do PIB,2016,-5.0063959104672,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNL_GDP,"Saldo orçamental global, incluindo donativos",Finanças públicas,% do PIB,2017,-3.1073372014103,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNL_GDP,"Saldo orçamental global, incluindo donativos",Finanças públicas,% do PIB,2018,-2.0231178403228,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNL_GDP,"Saldo orçamental global, incluindo donativos",Finanças públicas,% do PIB,2019,-0.066199291043616,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNL_GDP,"Saldo orçamental global, incluindo donativos",Finanças públicas,% do PIB,2020,2.9398592955374,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNL_GDP,"Saldo orçamental global, incluindo donativos",Finanças públicas,% do PIB,2021,-1.5155120484271,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNL_GDP,"Saldo orçamental global, incluindo donativos",Finanças públicas,% do PIB,2022,-2.2405165252088,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNL_GDP,"Saldo orçamental global, incluindo donativos",Finanças públicas,% do PIB,2023,-2.1311291893034,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNL_GDP,"Saldo orçamental global, incluindo donativos",Finanças públicas,% do PIB,2024,0.91762078541039,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNL_GDP,"Saldo orçamental global, incluindo donativos",Finanças públicas,% do PIB,2025,-3.4277475333844,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNL_GDP,"Saldo orçamental global, incluindo donativos",Finanças públicas,% do PIB,2026,-1.3668689825142,projeção,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNL_GDP,"Saldo orçamental global, incluindo donativos",Finanças públicas,% do PIB,2027,-0.5212988934407,projeção,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNLXG_GDP,"Saldo orçamental global, excluindo donativos",Finanças públicas,% do PIB,2004,-44.694148202772,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNLXG_GDP,"Saldo orçamental global, excluindo donativos",Finanças públicas,% do PIB,2005,10.614139895454,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNLXG_GDP,"Saldo orçamental global, excluindo donativos",Finanças públicas,% do PIB,2006,9.3478206246831,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNLXG_GDP,"Saldo orçamental global, excluindo donativos",Finanças públicas,% do PIB,2007,-0.40409673952837,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNLXG_GDP,"Saldo orçamental global, excluindo donativos",Finanças públicas,% do PIB,2008,-14.36006915723,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNLXG_GDP,"Saldo orçamental global, excluindo donativos",Finanças públicas,% do PIB,2009,-32.351315982292,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNLXG_GDP,"Saldo orçamental global, excluindo donativos",Finanças públicas,% do PIB,2010,-32.498453215158,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNLXG_GDP,"Saldo orçamental global, excluindo donativos",Finanças públicas,% do PIB,2011,-32.903592040174,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNLXG_GDP,"Saldo orçamental global, excluindo donativos",Finanças públicas,% do PIB,2012,-32.144486102386,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNLXG_GDP,"Saldo orçamental global, excluindo donativos",Finanças públicas,% do PIB,2013,-12.359391594606,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNLXG_GDP,"Saldo orçamental global, excluindo donativos",Finanças públicas,% do PIB,2014,-18.109964919281,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNLXG_GDP,"Saldo orçamental global, excluindo donativos",Finanças públicas,% do PIB,2015,-21.50916230104,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNLXG_GDP,"Saldo orçamental global, excluindo donativos",Finanças públicas,% do PIB,2016,-20.947339100467,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNLXG_GDP,"Saldo orçamental global, excluindo donativos",Finanças públicas,% do PIB,2017,-15.290611586396,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNLXG_GDP,"Saldo orçamental global, excluindo donativos",Finanças públicas,% do PIB,2018,-10.942215495707,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNLXG_GDP,"Saldo orçamental global, excluindo donativos",Finanças públicas,% do PIB,2019,-6.7066667617711,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNLXG_GDP,"Saldo orçamental global, excluindo donativos",Finanças públicas,% do PIB,2020,-7.5526191921404,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNLXG_GDP,"Saldo orçamental global, excluindo donativos",Finanças públicas,% do PIB,2021,-10.976767251571,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNLXG_GDP,"Saldo orçamental global, excluindo donativos",Finanças públicas,% do PIB,2022,-13.935888980074,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNLXG_GDP,"Saldo orçamental global, excluindo donativos",Finanças públicas,% do PIB,2023,-10.109647487695,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNLXG_GDP,"Saldo orçamental global, excluindo donativos",Finanças públicas,% do PIB,2024,-10.441238355506,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNLXG_GDP,"Saldo orçamental global, excluindo donativos",Finanças públicas,% do PIB,2025,-9.5279142130606,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNLXG_GDP,"Saldo orçamental global, excluindo donativos",Finanças públicas,% do PIB,2026,-8.9504324363435,projeção,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXCNLXG_GDP,"Saldo orçamental global, excluindo donativos",Finanças públicas,% do PIB,2027,-6.3766306813063,projeção,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGRXG_GDP,"Receita pública, excluindo donativos",Finanças públicas,% do PIB,2004,15.943837975618,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGRXG_GDP,"Receita pública, excluindo donativos",Finanças públicas,% do PIB,2005,54.2798837924,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGRXG_GDP,"Receita pública, excluindo donativos",Finanças públicas,% do PIB,2006,41.813646643753,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGRXG_GDP,"Receita pública, excluindo donativos",Finanças públicas,% do PIB,2007,38.514824425242,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGRXG_GDP,"Receita pública, excluindo donativos",Finanças públicas,% do PIB,2008,16.086610661134,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGRXG_GDP,"Receita pública, excluindo donativos",Finanças públicas,% do PIB,2009,16.260198472843,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGRXG_GDP,"Receita pública, excluindo donativos",Finanças públicas,% do PIB,2010,19.1910626763,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGRXG_GDP,"Receita pública, excluindo donativos",Finanças públicas,% do PIB,2011,20.456831167597,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGRXG_GDP,"Receita pública, excluindo donativos",Finanças públicas,% do PIB,2012,18.355704984394,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGRXG_GDP,"Receita pública, excluindo donativos",Finanças públicas,% do PIB,2013,23.149288434397,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGRXG_GDP,"Receita pública, excluindo donativos",Finanças públicas,% do PIB,2014,17.857853682156,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGRXG_GDP,"Receita pública, excluindo donativos",Finanças públicas,% do PIB,2015,20.075757100336,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGRXG_GDP,"Receita pública, excluindo donativos",Finanças públicas,% do PIB,2016,17.348897319288,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGRXG_GDP,"Receita pública, excluindo donativos",Finanças públicas,% do PIB,2017,16.639238008023,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGRXG_GDP,"Receita pública, excluindo donativos",Finanças públicas,% do PIB,2018,17.019051634247,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGRXG_GDP,"Receita pública, excluindo donativos",Finanças públicas,% do PIB,2019,16.125166522653,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGRXG_GDP,"Receita pública, excluindo donativos",Finanças públicas,% do PIB,2020,15.628172282255,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGRXG_GDP,"Receita pública, excluindo donativos",Finanças públicas,% do PIB,2021,14.655736898128,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGRXG_GDP,"Receita pública, excluindo donativos",Finanças públicas,% do PIB,2022,13.769567587573,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGRXG_GDP,"Receita pública, excluindo donativos",Finanças públicas,% do PIB,2023,13.809839715077,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGRXG_GDP,"Receita pública, excluindo donativos",Finanças públicas,% do PIB,2024,13.274759682126,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGRXG_GDP,"Receita pública, excluindo donativos",Finanças públicas,% do PIB,2025,12.535147636099,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGRXG_GDP,"Receita pública, excluindo donativos",Finanças públicas,% do PIB,2026,12.513397096425,projeção,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGRXG_GDP,"Receita pública, excluindo donativos",Finanças públicas,% do PIB,2027,14.364280704161,projeção,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGX_GDP,Despesa pública,Finanças públicas,% do PIB,2004,60.63798617839,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGX_GDP,Despesa pública,Finanças públicas,% do PIB,2005,43.665743896946,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGX_GDP,Despesa pública,Finanças públicas,% do PIB,2006,32.46582601907,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGX_GDP,Despesa pública,Finanças públicas,% do PIB,2007,38.918921164771,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGX_GDP,Despesa pública,Finanças públicas,% do PIB,2008,30.446679818364,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGX_GDP,Despesa pública,Finanças públicas,% do PIB,2009,48.611514455135,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGX_GDP,Despesa pública,Finanças públicas,% do PIB,2010,51.689515891458,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGX_GDP,Despesa pública,Finanças públicas,% do PIB,2011,53.360423207771,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGX_GDP,Despesa pública,Finanças públicas,% do PIB,2012,50.50019108678,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGX_GDP,Despesa pública,Finanças públicas,% do PIB,2013,35.508680029002,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGX_GDP,Despesa pública,Finanças públicas,% do PIB,2014,35.967818601437,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGX_GDP,Despesa pública,Finanças públicas,% do PIB,2015,41.584919401377,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGX_GDP,Despesa pública,Finanças públicas,% do PIB,2016,38.296236419755,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGX_GDP,Despesa pública,Finanças públicas,% do PIB,2017,31.929849594419,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGX_GDP,Despesa pública,Finanças públicas,% do PIB,2018,27.961267129954,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGX_GDP,Despesa pública,Finanças públicas,% do PIB,2019,22.831833284424,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGX_GDP,Despesa pública,Finanças públicas,% do PIB,2020,23.180791474395,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGX_GDP,Despesa pública,Finanças públicas,% do PIB,2021,25.632504149698,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGX_GDP,Despesa pública,Finanças públicas,% do PIB,2022,27.705456567647,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGX_GDP,Despesa pública,Finanças públicas,% do PIB,2023,23.919487202772,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGX_GDP,Despesa pública,Finanças públicas,% do PIB,2024,23.715998037632,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGX_GDP,Despesa pública,Finanças públicas,% do PIB,2025,22.06306184916,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGX_GDP,Despesa pública,Finanças públicas,% do PIB,2026,21.463829532769,projeção,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGX_GDP,Despesa pública,Finanças públicas,% do PIB,2027,20.740911385467,projeção,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXWDG_GDP,Dívida pública,Finanças públicas,% do PIB,2004,354.45187975736,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXWDG_GDP,Dívida pública,Finanças públicas,% do PIB,2005,334.17225916484,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXWDG_GDP,Dívida pública,Finanças públicas,% do PIB,2006,283.18075303961,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXWDG_GDP,Dívida pública,Finanças públicas,% do PIB,2007,110.13955351687,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXWDG_GDP,Dívida pública,Finanças públicas,% do PIB,2008,60.67257084725,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXWDG_GDP,Dívida pública,Finanças públicas,% do PIB,2009,70.314866186124,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXWDG_GDP,Dívida pública,Finanças públicas,% do PIB,2010,82.992441156854,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXWDG_GDP,Dívida pública,Finanças públicas,% do PIB,2011,86.01775329221,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXWDG_GDP,Dívida pública,Finanças públicas,% do PIB,2012,59.56523370582,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXWDG_GDP,Dívida pública,Finanças públicas,% do PIB,2013,76.849109859538,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXWDG_GDP,Dívida pública,Finanças públicas,% do PIB,2014,92.505467073673,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXWDG_GDP,Dívida pública,Finanças públicas,% do PIB,2015,101.1275728257,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXWDG_GDP,Dívida pública,Finanças públicas,% do PIB,2016,104.56798775053,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXWDG_GDP,Dívida pública,Finanças públicas,% do PIB,2017,92.297735386737,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXWDG_GDP,Dívida pública,Finanças públicas,% do PIB,2018,95.855289866642,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXWDG_GDP,Dívida pública,Finanças públicas,% do PIB,2019,98.638067034607,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXWDG_GDP,Dívida pública,Finanças públicas,% do PIB,2020,90.961807730218,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXWDG_GDP,Dívida pública,Finanças públicas,% do PIB,2021,85.057891969257,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXWDG_GDP,Dívida pública,Finanças públicas,% do PIB,2022,86.762271298116,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXWDG_GDP,Dívida pública,Finanças públicas,% do PIB,2023,73.230668075561,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXWDG_GDP,Dívida pública,Finanças públicas,% do PIB,2024,69.003600235903,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXWDG_GDP,Dívida pública,Finanças públicas,% do PIB,2025,59.127420960004,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXWDG_GDP,Dívida pública,Finanças públicas,% do PIB,2026,55.901904725891,projeção,AFR Regional Economic Outlook (October 2026),2026-12-30
+GGXWDG_GDP,Dívida pública,Finanças públicas,% do PIB,2027,54.208979387994,projeção,AFR Regional Economic Outlook (October 2026),2026-12-30
+BCA_GDP,"Balança corrente externa, incluindo donativos",Comércio externo,% do PIB,2004,-22.229796825188,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+BCA_GDP,"Balança corrente externa, incluindo donativos",Comércio externo,% do PIB,2005,-20.891523112558,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+BCA_GDP,"Balança corrente externa, incluindo donativos",Comércio externo,% do PIB,2006,-33.940479874515,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+BCA_GDP,"Balança corrente externa, incluindo donativos",Comércio externo,% do PIB,2007,84.848967199887,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+BCA_GDP,"Balança corrente externa, incluindo donativos",Comércio externo,% do PIB,2008,-17.611301219946,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+BCA_GDP,"Balança corrente externa, incluindo donativos",Comércio externo,% do PIB,2009,-24.2414237568,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+BCA_GDP,"Balança corrente externa, incluindo donativos",Comércio externo,% do PIB,2010,-23.589156665894,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+BCA_GDP,"Balança corrente externa, incluindo donativos",Comércio externo,% do PIB,2011,-28.568170208256,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+BCA_GDP,"Balança corrente externa, incluindo donativos",Comércio externo,% do PIB,2012,-23.87712825101,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+BCA_GDP,"Balança corrente externa, incluindo donativos",Comércio externo,% do PIB,2013,-16.353225525124,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+BCA_GDP,"Balança corrente externa, incluindo donativos",Comércio externo,% do PIB,2014,-25.226206520747,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+BCA_GDP,"Balança corrente externa, incluindo donativos",Comércio externo,% do PIB,2015,-13.464496977627,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+BCA_GDP,"Balança corrente externa, incluindo donativos",Comércio externo,% do PIB,2016,-6.3595993597837,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+BCA_GDP,"Balança corrente externa, incluindo donativos",Comércio externo,% do PIB,2017,-13.758678186731,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+BCA_GDP,"Balança corrente externa, incluindo donativos",Comércio externo,% do PIB,2018,-12.942180663377,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+BCA_GDP,"Balança corrente externa, incluindo donativos",Comércio externo,% do PIB,2019,-12.686434002976,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+BCA_GDP,"Balança corrente externa, incluindo donativos",Comércio externo,% do PIB,2020,-10.76492220946,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+BCA_GDP,"Balança corrente externa, incluindo donativos",Comércio externo,% do PIB,2021,-12.994519871169,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+BCA_GDP,"Balança corrente externa, incluindo donativos",Comércio externo,% do PIB,2022,-15.453506164659,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+BCA_GDP,"Balança corrente externa, incluindo donativos",Comércio externo,% do PIB,2023,-8.6147016448501,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+BCA_GDP,"Balança corrente externa, incluindo donativos",Comércio externo,% do PIB,2024,2.3675320359116,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+BCA_GDP,"Balança corrente externa, incluindo donativos",Comércio externo,% do PIB,2025,-4.3286116086915,observado/estimado,AFR Regional Economic Outlook (October 2026),2026-12-30
+BCA_GDP,"Balança corrente externa, incluindo donativos",Comércio externo,% do PIB,2026,-6.092706824546,projeção,AFR Regional Economic Outlook (October 2026),2026-12-30
+BCA_GDP,"Balança corrente externa, incluindo donativos",Comércio externo,% do PIB,2027,-4.7961542881164,projeção,AFR Regional Economic Outlook (October 2026),2026-12-30

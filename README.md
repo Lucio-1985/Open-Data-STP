@@ -2,7 +2,7 @@
 
 Projeto para **reunir, organizar e facilitar o acesso aos dados públicos de São Tomé e Príncipe** — estatísticas, finanças públicas, energia e outros — num único ponto de acesso, com dados limpos e prontos a usar.
 
-> Estado: **Fase 1 concluída** (144 fontes inventariadas em [`inventario/`](inventario/)). Em curso: **Fase 2 — APIs internacionais** (Banco Mundial).
+> Estado: **Fase 1 concluída** (144 fontes inventariadas em [`inventario/`](inventario/)). Em curso: **Fase 2 — APIs internacionais** (Banco Mundial ✅, FMI).
 > Dados limpos: **receitas fiscais 2017–2025** em [`dados/limpos/impostos/`](dados/limpos/impostos/) e **comércio externo mensal 2023–2025** em [`dados/limpos/aga/`](dados/limpos/aga/).
 
 ## About this project (English)
@@ -59,7 +59,7 @@ Cada ficheiro Excel tem uma folha **"Leia-me"** com a fonte dos dados, a data da
 |---|---|---|
 | 0 | Preparação do projeto | ✅ Concluída |
 | 1 | Inventário das bases de dados de STP | ✅ Concluída (144 fontes; os pontos «a confirmar» são resolvidos ao recolher cada fonte) |
-| 2 | Pacote Python — fontes internacionais (APIs) | 🟡 Em curso: módulo do Banco Mundial (`open_data_stp.banco_mundial`) |
+| 2 | Pacote Python — fontes internacionais (APIs) | 🟡 Em curso: Banco Mundial ✅ (`open_data_stp.banco_mundial`), FMI (`open_data_stp.fmi`) |
 | 3 | Fontes nacionais (INE, BCSTP, Finanças) | 🟡 Em curso: receitas fiscais 2017–2025 e comércio externo 2023–2025 já disponíveis |
 | 4 | Painel público | ⚪ Por iniciar |
 | 5 | Parcerias e continuidade | ⚪ Por iniciar |
