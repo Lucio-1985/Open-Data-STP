@@ -257,4 +257,7 @@ if __name__ == "__main__":
     print(f"\n{longo.indicador_codigo.nunique()} indicadores com dados, {len(longo)} valores.")
     if falhas:
         print("Sem dados:", ", ".join(falhas))
-    print("Ficheiros gravados em dados/limpos/banco_mundial/ e dados/excel/banco_mundial_wdi.xlsx")
+    print("Ficheiros gravados:")
+    print("  brutos: dados/brutos/banco_mundial/ (JSON com a data de hoje)")
+    print("  limpos: dados/limpos/banco_mundial/wdi_stp.csv e indicadores.csv")
+    print("  Excel:  dados/excel/banco_mundial_wdi.xlsx")
